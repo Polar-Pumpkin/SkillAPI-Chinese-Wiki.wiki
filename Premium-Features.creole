@@ -1,0 +1,11 @@
+==当前付费版中额外添加的新特性==
+在当前版本中存在的新功能. 这个表格会随着时间推移而边长哦^^.
+|= 类别 |= 功能
+| 施法 | [[从特定格位施法 | _Slot Casting]] \\ [[自定义施法 | _Custom Casting]] \\ [[战斗模式施法 | _Combat Casting]]
+| [[属性 | https://github.com/Eniripsa96/SkillAPI/wiki/Attributes#stat-modifiers]] | 攻击速度 \\ 防御 \\ 装甲韧性 \\ 神佑 \\ 元素技能伤害 \\ 元素技能防御
+| 经验值 | 从破坏方块中获得 \\ 从放置方块中获得 \\ 从合成中获得
+| 条件判断 | [[峰值(Ceiling) | _Condition Ceiling]] \\ [[其他(Else) | _Condition Else]] \\ [[实体类型 | _Condition Entity Type]] \\ [[权限 | _Condition Permission]] \\ [[格位 | _Condition Slot]]
+| 机制 | [[Buff | _Mechanic Buff]] \\ [[耐久度 | _Mechanic Durability]] \\ [[饱食度 | _Mechanic Food]] \\ [[仇恨抹除 | _Mechanic Forget Targets]] \\ [[生命组 | _Mechanic Health Set]] \\ [[手持物品 | _Mechanic Held Item]] \\ [[粒子效果 | _Mechanic Particle Effect]] \\ [[取消效果 | _Mechanic Cancel Effect]] \\ [[触发器 | _Mechanic Trigger]] \\ [[距离值 | _Mechanic Value Distance]] \\ [[生命值 | _Mechanic Value Health]] \\ [[Lore 格位值 | _Mechanic Value Lore Slot]] \\ [[法力值 | _Mechanic Value Mana]] \\ [[变量值 | _Mechanic Value Placeholder]]
+| 配置文件 | [[高度可自定义 GUI 布局 | _Custom GUIS]] \\ [[可自定义物品格位 | _Custom Item Slots]] \\ [[高级计算公式 | _SkillAPI Formulas]] \\ 元素伤害
+| 优化 | 属性优化 \\ 异步任务执行 \\ 物品数据缓存 \\ 动态事件注册 \\ 高效目标搜寻 \\ 高效公式计算
+| 其他 | [[支持 PlaceholderAPI | _PlaceholderAPI]]

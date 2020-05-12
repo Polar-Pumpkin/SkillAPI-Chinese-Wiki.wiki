@@ -1,0 +1,8 @@
+== 概览 ==
+您可以禁用或启用 SkillAPI 在特定世界中的功能是否开启, 以防止它影响到您服务器中的其他游戏模块.
+
+== 配置 ==
+于 config.yml 配置文件的底部, 有一个 "Worlds" 配置项. 它提供了 3 个子配置项:
+| enable | 是否启用 SkillAPI 世界限制 |
+| use-as-enabling | 若设置为 true, SkillAPI 将只在配置的世界中正常工作. 在除此之外的世界, SkillAPI 的功能都将被禁用 |
+| worlds | 目标世界列表 |

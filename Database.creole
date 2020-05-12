@@ -1,0 +1,14 @@
+== 配置 SQL 链接 ==
+若需要配置并启用 SQL 数据库保存功能, 打开 config.yml 配置文件并找到 "Saving" 配置项. 将 "sql-database" 子配置项设置为 true, 然后在填写 "sql-details" 子配置项中填写您的数据库连接的详细信息.
+
+== 数据表架构 ==
+对于那些计划从数据库中读取插件数据于网站上或供给其他类似功能使用的需求, SkillAPI 所使用的数据表架构是仅有 3 列的惰性架构:
+|= 字段名 |= 字段类型 |= 描述
+| Name | VARCHAR(64) | 玩家的 UUID |
+| id | INT KEY AUTO_INCREMENT | 条目的增量索引 |
+| data | TEXT | 对应玩家的的 YAML 数据 |
+
+== 解析 YAML 数据 ==
+若您需要为一个网站解析玩家的 YAML 数据, 您可以使用为 SkillAPI 动态编辑器 而制作的 JavaScript YAML 解析器. 源代码可于此处找到:
+
+[[JavaScript YAML Parser Source|https://github.com/Eniripsa96/SkillAPI-Dynamic-Editor/blob/master/js/yaml.js]]

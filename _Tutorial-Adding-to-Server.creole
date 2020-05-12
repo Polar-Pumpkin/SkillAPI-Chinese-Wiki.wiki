@@ -1,0 +1,17 @@
+== 添加单一技能 ==
+| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/SaveSkillButton.png}} | Click on the "Save Skill" button in the skill effect editor. This will download the .yml file for you. |
+| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/skillsFolder.png}} | Now just place that .yml file into the folder at \\{{{plugins > SkillAPI > dynamic > skill}}} \\ See the image to the left for an example. 
+| _______________________________ 
+
+== 添加单一职业 ==
+| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/SaveClassButton.png}} | Click on the "Save Class" button at the bottom when editing the class. This will download the .yml for you. |
+| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/classFolder.png}} | Now just place that .yml file into the folder at \\{{{plugins > SkillAPI > dynamic > class}}} \\ See the image to the left for an example.  |
+| _______________________________
+
+== Adding all at once ==
+| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/BackupButton.png}} | Click on the "Backup All Data" button at the top right of the editor. This will give you two .yml files that contain the data for all skills and classes you've made. |
+| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/dynamicFolder.png}} | Now just place both .yml files into the folder at \\{{{plugins > SkillAPI > dynamic}}} \\ See the image to the left for an example. Overwrite existing files and make sure the names are correct. |
+| _______________________________
+
+== Run the server ==
+Once you've done one of the above methods, run your server and the files you copied over should load in and be available to use!

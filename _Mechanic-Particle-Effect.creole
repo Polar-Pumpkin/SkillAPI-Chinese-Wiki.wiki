@@ -1,0 +1,46 @@
+=== Effect ===
+Plays an advanced particle animation based on formulas.
+
+=== Options ===
+|= Name |= YAML Key |= Type |= Description |
+| Effect Key | effect-key | [[String|_Option String]] | The key to refer to this effect by. This can be used in the [[Cancel Effect Mechanic|_Mechanic Cancel Effect]]. Note: this must be unique to other effects as the first effect to play for a given key is cached and will overwrite other effects with the same key. |
+| Duration | duration | [[Scaling Time|_Option Scaling Time]] | How long the effect should play for |
+| Shape | -shape | [[String|_Option String]] | The pattern defined in [[effects.yml|https://github.com/Eniripsa96/SkillAPI/wiki/Default-Configs#effectsyml]] for the arrangement of particles each tick |
+| Shape Direction | -shape-dir | [[Dropdown|_Option Dropdown]] | The direction to align the particle shape (XZ being flat) |
+| Shape Size | -shape-size | [[String|_Option String]] | The formula to use for how large the shape is. See below for available variables |
+| Animation | -animation | [[String|_Option String]] | The pattern defined in [[effects.yml|https://github.com/Eniripsa96/SkillAPI/wiki/Default-Configs#effectsyml]] for the particles to follow |
+| Animation Direction | -anim-dir | [[Dropdown|_Option Dropdown]] | The direction to align the path (XZ being flat) |
+| Animation Size | -anim-size | [[String|_Option String]] | The formula to use for how large the path is. See below for available variables |
+| Interval | -interval | [[Integer|_Option Integer]] | How often to play particles in ticks |
+| View Range | -view-range | [[Integer|_Option Integer]] | How far away the particles can be seen from |
+| Particle Type | -particle-type | [[Dropdown|_Option Dropdown]] | The type of particle to show |
+| Particle Num | -particle-num | [[Integer|_Option Integer]] | Integer data for packet particles |
+| DX | -particle-dx | [[Number|_Option Number]] | The "X" or red value for packet particles |
+| DY | -particle-dy | [[Number|_Option Number]] | The "Y" or green value for packet particles |
+| DZ | -particle-dz | [[Number|_Option Number]] | The "Z" or blue value for packet particles |
+| Speed | -particle-speed | [[Number|_Option Number]] | The "speed" value of packet particles |
+
+=== Details ===
+The animation and shape formulas can use the following variables:
+|= Variable |= Description |
+| t | domain * currentStep / step |
+| p | currentStep / step |
+| c | cos(Math.PI * 2 * domain * currentStep / step) |
+| s | sin(Math.PI * 2 * domain * currentStep / step) |
+| x | base X value |
+| y | base Y value |
+| z | base Z value |
+| v | level of the effect (associated skill level) |
+
+=== Using Effects.yml ===
+Each entry in effects.yml has 7 options:
+| formula | Equation for determining the locations of particles
+| steps | how many positions to go through
+| copies | how many times to copy the particles (will be copied symmetrically around the center
+| domain | rotation that the formula goes through (0 is a straight line, 1 is a full circle) 
+| x | offset in the x direction
+| y | offset in the y direction
+| z | offset in the z direction
+
+=== Usage Examples ===
+-- To be added --

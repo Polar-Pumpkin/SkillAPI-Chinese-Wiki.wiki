@@ -1,0 +1,13 @@
+== How To Customize Menus ==
+Use the "/class customize" command and then interact with the menu to switch between menus and change the positioning of any icons you want, optionally removing them from the menu by moving them into the player inventory area. Changes are applied once you change menus or close the customization GUI. Once applied, any player that opens the adjusted menu will see the new format.
+
+== The Customization GUI ==
+The top inventory is the menu you are customizing. The player inventory is available icons which hold any icons not included in the menu. The hotbar are the buttons to switch between menus, change the size of the menu and add or remove pages to the menu.
+
+== Aspects that can be customized ==
+You are able to organize, hide, or add new icons, change the sizes of, or add/remove pages to any of the following SkillAPI menus:
+|= Menu |= Description |
+| Attributes | Accessed via "/class attr" and contains all of the attributes defined in attributes.yml. You can hide attributes in order to provide stats that can't be invested in for use with items or skills. |
+| Skills | Accessed via "/class skill" and contains all the skills for any given class. You can customize the placements for each individual class for full customization. |
+| Classes | Accessed via "/class profess" and contains all of the classes available for a player to profess into. You can customize the placements for any profession including subclassing. |
+| Details | Accessed via "/class skill" when there's multiple class groups and contains each class group as a placeholder. Can customize where each class group will be displayed when the player is choosing the one to see the skills for. |

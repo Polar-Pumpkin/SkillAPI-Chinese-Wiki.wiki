@@ -1,0 +1,64 @@
+== 访问编辑器 ==
+您可以于此处找到编辑器:
+
+[[动态工具|http://eniripsa96.github.io/SkillAPI/]]
+
+== 需要了解的内容 ==
+| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/tooltip.png}} | 将鼠标悬停在任何选项的标签上可为您提供说明性文字. |
+| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/scalingNumbers.png}} | 像这样的选项代表的是一个基数, 后面紧跟着的是每级所变化的数字 (于技能中代表技能等级, 于职业中则代表职业等级). 两个框都接受负数或小数. |
+| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/loadingFiles.png}} | 您可以拖入先前写好的 .yml 文件 (或您找到的现成示例) 于工具的任意地方, 然后您就可以编辑它的内容了. |
+| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/dragAndDrop.png}} | 技能效果可以被拖拽入其他位置从而改变其结构. |
+| _______________________________ 
+
+== 教程列表 ==
+* [[技能基础|_Tutorial Skill Basics]]
+* [[职业基础|_Tutorial Class Basics]]
+* [[向服务器添加数据|_Tutorial Adding to Server]]
+* [[进阶 · 目标选择|_Tutorial Advanced Targeting]]
+* [[进阶 · 标识|_Tutorial Advanced Flags]]
+* [[进阶 · 数据值|_Tutorial Advanced Values]]
+
+== 完整参考文档列表 ==
+
+=== 触发器 ===
+| [[方块破坏|_Trigger Block Break]] | [[方块放置|_Trigger Block Place]] | [[技能释放|_Trigger Cast]] | [[效果清除|_Trigger Cleanup]] |
+| [[潜行|_Trigger Crouch]] | [[死亡|_Trigger Death]] | [[初始化|_Trigger Initialize]] | [[环境伤害|_Trigger Environment Damage]] | 
+| [[击杀|_Trigger Kill]] | [[着陆|_Trigger Land]] | [[射击|_Trigger Launch]] | [[移动|_Trigger Move]] |
+| [[物理伤害|_Trigger Physical Damage]] | [[技能伤害|_Trigger Skill Damage]] | [[受到物理伤害|_Trigger Took Physical Damage]] | [[受到技能伤害|_Trigger Took Skill Damage]] |
+
+=== 目标选择 ===
+| [[区域选择|_Target Area]] | [[锥形选择|_Target Cone]] | [[线性选择|_Target Linear]] | [[位置选择|_Target Location]] | 
+| [[最近选择|_Target Nearest]] | [[偏移|_Target Offset]] | [[记忆选择|_Target Remember]] | [[自我选择|_Target Self]] | 
+| [[单一选择|_Target Single]] | 
+
+=== 触发条件 ===
+| [[护甲|_Condition Armor]] | [[属性|_Condition Attribute]] | [[生态群系|_Condition Biome]] | [[方块|_Condition Block]] | 
+| [[施法等级|_Condition Cast Level]] | [[Ceiling|_Condition Ceiling]] | [[几率|_Condition Chance]] | [[职业|_Condition Class]] | 
+| [[职业等级|_Condition Class Level]] | [[战斗|_Condition Combat]] | [[潜行|_Condition Crouch]] | [[方向|_Condition Direction]] | 
+| [[高度|_Condition Elevation]] | [[Else 条件|_Condition Else]] | [[实体类型|_Condition Entity Type]] | [[火焰|_Condition Fire]] | 
+| [[标识|_Condition Flag]] | [[地面|_Condition Ground]] | [[生命值|_Condition Health]] | [[背包|_Condition Inventory]] | 
+| [[物品|_Condition Item]] | [[光照|_Condition Light]] | [[Lore|_Condition Lore]] | [[法力值|_Condition Mana]] | 
+| [[显示名|_Condition Name]] | [[副手|_Condition Offhand]] | [[权限|_Condition Permission]] | [[药水效果|_Condition Potion]] | 
+| [[技能等级|_Condition Skill Level]] | [[格位|_Condition Slot]] | [[状态|_Condition Status]] | [[时间|_Condition Time]] | 
+| [[工具|_Condition Tool]] | [[值|_Condition Value]] | [[水源|_Condition Water]] | [[天气|_Condition Weather]] | 
+
+=== 机制 ===
+| [[属性|_Mechanic Attribute]] | [[方块|_Mechanic Block]] | [[增益|_Mechanic Buff]] | [[取消|_Mechanic Cancel]] | 
+| [[取消效果|_Mechanic Cancel Effect]] | [[频道|_Mechanic Channel]] | [[清除效果|_Mechanic Cleanse]] | [[指令|_Mechanic Command]] | 
+| [[冷却|_Mechanic Cooldown]] | [[伤害|_Mechanic Damage]] | [[伤害增益|_Mechanic Damage Buff]] | [[Lore 伤害|_Mechanic Damage Lore]] | 
+| [[防御增益|_Mechanic Defense Buff]] | [[延迟|_Mechanic Delay]] | [[伪装|_Mechanic Disguise]] | [[耐久值|_Mechanic Durability]] | 
+| [[爆炸|_Mechanic Explosion]] | [[火焰|_Mechanic Fire]] | [[标识|_Mechanic Flag]] | [[清除标识|_Mechanic Flag Clear]] | 
+| [[标识切换|_Mechanic Flag Toggle]] | [[饱食度|_Mechanic Food]] | [[遗忘目标|_Mechanic Forget Targets]] | [[治疗|_Mechanic Heal]] | 
+| [[设置生命值|_Mechanic Health Set]] | [[手持物品|_Mechanic Held Item]] | [[免疫|_Mechanic Immunity]] | [[中断|_Mechanic Interrupt]] | 
+| [[物品|_Mechanic Item]] | [[投掷物物品|_Mechanic Item Projectile]] | [[移除物品|_Mechanic Item Remove]] | [[射击|_Mechanic Launch]] | 
+| [[雷击|_Mechanic Lightning]] | [[法力|_Mechanic Mana]] | [[提示信息|_Mechanic Message]] | [[粒子|_Mechanic Particle]] | 
+| [[粒子动画|_Mechanic Particle Animation]] | [[粒子效果|_Mechanic Particle Effect]] | [[粒子投掷物|_Mechanic Particle Projectile]] | [[被动效果|_Mechanic Passive]] | 
+| [[权限|_Mechanic Permission]] | [[药水效果|_Mechanic Potion]] | [[药水投掷物|_Mechanic Potion Projectile]] | [[投掷物实体|_Mechanic Projectile]] | 
+| [[合并|_Mechanic Purge]] | [[推力|_Mechanic Push]] | [[记忆目标|_Mechanic Remember Targets]] | [[重复|_Mechanic Repeat]] | 
+| [[音效|_Mechanic Sound]] | [[速度|_Mechanic Speed]] | [[状态|_Mechanic Status]] | [[嘲讽|_Mechanic Taunt]] | 
+| [[触发器|_Mechanic Trigger]] | [[添加值|_Mechanic Value Add]] | [[属性值|_Mechanic Value Attribute]] | [[复制值|_Mechanic Value Copy]] | 
+| [[距离值|_Mechanic Value Distance]] | [[生命值|_Mechanic Value Health]] | [[坐标值|_Mechanic Value Location]] | [[Lore 值|_Mechanic Value Lore]] | 
+| [[Lore 格位值|_Mechanic Value Lore Slot]] | [[法力值|_Mechanic Value Mana]] | [[倍数值|_Mechanic Value Multiply]] | [[变量值|_Mechanic Value Placeholder]] | 
+| [[随机值|_Mechanic Value Random]] | [[Value Set|_Mechanic Value Set]] | [[路径点|_Mechanic Warp]] | [[路径点坐标|_Mechanic Warp Location]] | 
+| [[随机路径点|_Mechanic Warp Random]] | [[路径点切换|_Mechanic Warp Swap]] | [[目标路径点|_Mechanic Warp Target]] | [[路径点值|_Mechanic Warp Value]] | 
+| [[狼群|_Mechanic Wolf]] | 

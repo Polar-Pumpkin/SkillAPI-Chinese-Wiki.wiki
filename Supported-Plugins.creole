@@ -1,0 +1,24 @@
+== [[Vault|http://dev.bukkit.org/bukkit-plugins/vault/]] ==
+SkillAPI 允许通过 Vault 管理权限
+
+== [[Lib's Disguises|https://www.spigotmc.org/resources/libs-disguises.81/]]
+SkillAPI 允许通过 Lib's Disguises 来技能效果能使玩家或怪物获得伪装
+
+== [[Parties|http://dev.bukkit.org/bukkit-plugins/skillapi-parties/]] ==
+Parties 是 SkillAPI 指定组队插件, 可以在队伍成员中共享经验点. 它还包含对 "Instances" 插件的内置支持.
+
+== [[Mythic Mobs|http://dev.bukkit.org/bukkit-plugins/mythicmobs/]] ==
+Mythic Mobs 可以为 SkillAPI 提供经验域(即经验来源)
+
+== [[Beton Quest|http://dev.bukkit.org/bukkit-plugins/betonquest/]] ==
+Beton Quests 为 SkillAPI 提供了内置的配置项支持
+
+== [[Quests|https://www.spigotmc.org/resources/quests.3711/]] ==
+SkillAPI 为 Quests 插件添加了一个模块, 允许任务针对玩家的 SkillAPI 特性作出奖励或要求.
+=== Rewards ===
+| 经验值 | 给予任务一个奖励选项, 给予玩家 SkillAPI 的经验点 |
+| 职业 | 使任务奖励可以给予玩家职业, 也可以推进玩家在其职业的转职成长轨道上的进度. |
+
+=== Requirements ===
+| 职业等级需求 | 给予任务一个条件选项, 要求玩家的职业必须达到指定等级. |
+| 职业需求 | 在任务条件中要求玩家必须加入指定职业或成为目标职业的转职职业之一. 同样支持同时指定多职业, 使用逗号分隔 (例如 Warrior,Magician) |

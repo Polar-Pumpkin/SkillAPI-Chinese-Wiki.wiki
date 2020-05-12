@@ -1,0 +1,12 @@
+=== Activation ===
+Child effects are activated when the previous effect failed (missing targets or conditions not passing).
+
+=== Options ===
+This trigger doesn't have any options.
+
+=== Details ===
+* Shortcut instead of creating opposite scenarios
+* More efficient than alternatives such as flags
+
+=== Usage Examples ===
+-- To be added --

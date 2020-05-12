@@ -1,0 +1,5 @@
+| [[https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/ClassDetails.png]] | 当创建职业时, 您可以看见 "职业详细信息(Class Details)" 节, 于此处您可以设置职业的各种课用设置. |
+| [[https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/ClassParent.png]] | 其中一个主要的配置项是 "父职业(Parent)". 这可以让您创建职业转职路线, 例如从战士转职为骑士. 若需要这么做, 当您创建骑士的职业时, 您应该设置战士为其父职业. |
+| [[https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/CustomAttributes.png]] | 若您要使用属性来自定义化这些职业, 您可以将您的 attributes.yml 配置文件拖入编辑器然后此处的可用配置项将会自动匹配您上传的配置文件的更改. |
+| [[https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/SkillList.png]] | 确认您给您的职业添加了您想要给予它们的技能. 每一行都代表一个技能名. 大小写不敏感. |
+| _______________________________ 

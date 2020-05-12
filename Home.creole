@@ -1,0 +1,43 @@
+{{https://proxy.spigotmc.org/4d61b682327d93689c2d0de793932df5864203cf?url=https%3A%2F%2Fgithub.com%2FEniripsa96%2FSkillAPI%2Fblob%2Fmaster%2Feditor%2Fss%2Ftitle.PNG%3Fraw%3Dtrue|SkillAPI}}
+----
+=== 概览 ===
+SkillAPI 是一个强大的 RPG 插件, 允许您创建自定义技能或职业而完全不需要接触任何代码. 可以使用编辑器来简化该过程, 若您想要对该插件进行更深程度的自定义化, 您可以查看 API 代码.
+=== 兼容性支持 ===
+最新的构建支持从 1.7.x 直到 1.13.x 的服务器. 仅在 Spigot 服务端中测试.
+
+对于 Cauldron 服务端的支持十分有限 (一些粒子效果, Action Bar 消息, 以及一些其他的功能将无法正常使用).
+=== 前置插件 ===
+* [[MCCore|http://dev.bukkit.org/bukkit-plugins/mccore/]]
+=== 插件信息 ===
+* [[命令|Commands]]
+* [[权限|Permissions]]
+* [[默认配置文件|Default Configs]]
+=== 插件特性 ===
+对于付费版中添加的新特性, 请查看 [[付费版功能|Premium Features]] 页面.
+| [[职业|Classes]] | 为您的 RPG 服务器或小游戏服务器带来一个职业升级, 种族支持, 以及其他更多内容, 有深度的职业系统 |
+| [[技能|Skills]] | 完全可自定义的技能带来无限可能, 支持创建技能树和多种技能等级 |
+| [[施法系统|Skill Casting]] | 提供供您选择的多种多样技能释放方式 |
+| [[RPG 物品|Items]] | 可以根据物品上特殊格式的 Lore 信息为物品添加各种条件要求或属性增益 |
+| [[属性|Attributes]] | 一个多功能的 RPG 属性系统 (强度, 敏捷, 以及其他属性.) 完全可根据您的需求自定义 |
+| [[升级效果|Level Up]] | 可以使您在玩家升级后自动执行几乎任何事情 |
+| [[职业与技能编辑器|http://eniripsa96.github.io/SkillAPI/]] | 一个强大的编辑器工具使您创建您自己的技能或职业更加简单, 并且无需接触任何代码 |
+| [[SQL 数据库支持|Database]] | 完全支持向 SQL 数据库内存储数据, 用于跨服共享数据 |
+| [[经验曲线|Experience]] | 允许完全自定义升级所需的经验曲线公式, 借此您可以控制玩家的升级速度 |
+| [[多世界支持|Worlds]] | 允许在任意指定的世界中禁用功能, 这样即可防止其影响到您服务器中的其他游戏模式 |
+| [[自定义状态|Custom Statuses]] | 眩晕, 禁锢, 沉默, 此插件还能为您提供更多特殊状态 |
+| [[聊天前缀|Chat Prefixes]] | 添加可以反映出玩家职业的多彩聊天前缀 |
+| _____________________
+
+=== 教程 ===
+| [[安装|Installation]] | 一套完整的将 SkillAPI 安装到您的服务器上的步骤流程 |
+| [[在线工具|Dynamic Tool]] | 提供关于使用此工具创建您自己的技能与职业并将其添加到您的服务器上的有关信息 |
+| [[API|Code API]] | 包含用于使用该插件的 Java API 的相关介绍, 示例, 和一些有用的链接 |
+| ____________
+
+=== 快速链接 ===
+* [[付费版 Spigot 页面|https://www.spigotmc.org/resources/skillapi-premium.28029/]]
+* [[免费版 Spigot 页面|https://www.spigotmc.org/resources/skillapi.4824/]]
+* [[Bukkit 页面|http://dev.bukkit.org/bukkit-plugins/skillapi/]]
+* [[在线工具|http://eniripsa96.github.io/SkillAPI/]]
+* [[示例技能|https://skillexamples.herokuapp.com/]]
+* [[Discord 服务器|https://discord.gg/KX2ygZJ]]

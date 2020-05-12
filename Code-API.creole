@@ -1,0 +1,14 @@
+== 概览 ==
+SkillAPI 提供了一种简易的方法, 通过代码即可开始创造您自己的技能或职业. 您可能需要在阅读 JavaDocs, 源代码, 或者下方的教程链接后开始起步编写您的代码级内容.
+
+== 实用链接 ==
+* [[JavaDocs|http://eniripsa96.github.io/SkillAPI/javadoc//]]
+* [[源代码|https://github.com/Eniripsa96/SkillAPI]]
+
+== 教程 ==
+每一份教程皆包含了示例.
+* [[代码技能|_Tutorial Coding Skills]]
+* [[职业|_Tutorial Coding Classes]]
+* [[子插件|_Tutorial Coding Plugins]]
+* [[动态触发器|_Tutorial Coding Triggers]]
+* [[动态元件|_Tutorial Coding Components]]

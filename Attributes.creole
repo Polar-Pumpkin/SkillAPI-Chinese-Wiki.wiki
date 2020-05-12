@@ -1,0 +1,86 @@
+== Overview ==
+Attributes provide a flexible way to control various stats which the player can invest points into. Each class can have base amounts, skills can modify them, and items can have lore which provides extra attributes.
+
+== Enabling Attributes ==
+Attributes are disabled by default. To enable them, edit the config.yml and change "attributes-enabled" under "Classes" to true.
+
+== Attributes.yml ==
+This is the main config file for attributes. You can completely customize them, changing which ones are available and what they do. The available options are:
+* The name of the attribute
+* The max amount of points a player can invest
+* The icon used to represent the attribute in the GUI
+* What dynamic skill settings they affect
+* The stats they effect
+
+== Default Attributes ==
+ | Vitality       | +1 HP                    |
+ | Spirit         | +1 Mana and +2.5% Regen  |
+ | Intelligence   | +2.5% Skill Damage       |
+ | Strength       | +2.5% Physical Damage    |
+ | Dexterity      | +2.5% Skill Range        |
+
+== Stat Modifiers ==
+Attributes can directly modify certain stats. The format for these is the following:
+
+{{{<stat>: '<formula>'}}}
+
+The <stat> part is the stat to modify, which can be one of these stats:
+
+| armor | [PREM, 1.9+] Vanilla damage mitigation |
+| armor-toughness | [PREM, 1.9+] Secondary vanilla damage mitigation |
+| attack-speed | [PREM, 1.9+] Weapon recharge time |
+| cooldown | [PREM] Modifies skill cooldowns |
+| defense-<type> | [PREM] Reduces damage taken from various damage sources. See the [[DamageCause docs|https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html]] to see supported types. Use lower-case versions of it, such as \\ "defense-block_explosion".
+| exp | [PREM] increases all class experience gained |
+| health | The max health of the player |
+| hunger | [PREM] Increases how long hunger lasts. This attribute is always based off of a base value of 1. A resulting value of 2 would double how long the hunger bar lasts, for example.
+| hunger-heal | [PREM] Increases how much you heal while satiated
+| knockback-resist | [PREM, 1.9+] Probability of resisting knockback as a decimal (1.0 is 100% change to resist)
+| luck | [PREM, 1.9+] loot table chances |
+| mana | The max mana of the player |
+| mana-regen | The amount of mana regeneration the player has |
+| move-speed | The movement speed of the player |
+| physical-damage | The amount of damage done by physical (basic or projectile) attacks |
+| physical-defense | The amount of damage taken by physical (basic or projectile) attacks |
+| skill-damage | The amount of damage done by skills |
+| skill-damage-<classification> | [PREM] The amount of damage done by skills with the specified classification |
+| skill-defense | The amount of damage taken by skills |
+| skill-defense-<classification> | [PREM] The amount of damage taken by skills with the specified classification |
+|____________________________________|
+
+== 动态设置 ==
+属性可以修改动态技能的设置值. 它们按照类别来分类 (Mechanic(机制), Target(目标), 或 Condition(条件)) 然后遵循以下格式:
+
+{{{<设置项>-<值名>: '<公式>'}}}
+
+以下示例代表每一属性点将提升 2% 的攻击(Damage):
+
+{{{Damage-value: 'a*0.02+1*v'}}}
+
+该示例表示发射更多的粒子特效:
+
+{{{Particle Projectile-amount: 'a*0.5+v'}}}
+
+您还可以添加条件以影响指定的内容. 该示例表示仅当目标设置项的 Icon Key 被设置为 "example" 时更改属性值:
+
+{{{Damage-value: 'a*0.05+1*v:icon-key=example'}}}
+
+您也可以添加多个公式语句来针对不同的组赋以不同的值. 该示例表示当目标的 Icon Key 被设置为 "example" 时提升 5% 的伤害, 而对于其他组仅提升 2%:
+
+{{{Damage-value: 'a*0.05+1*v:icon-key=example|a*0.02+1*v'}}}
+
+== 公式 ==
+若需要了解公式的详细符号含义, 请参阅该页面:
+
+[[公式|_SkillAPI Formulas]]
+
+== 公式实例 ==
+=== 绝对数值 ===
+
+{{{a*<num>+v}}}
+<num> 为目标属性的变动值.
+
+=== 百分数值 ===
+
+{{{v(a*<num>+1)}}}
+<num> 是百分数对应的小数值. (例. 0.01 为 1%)

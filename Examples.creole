@@ -1,0 +1,13 @@
+== 示例数据库 ==
+现成的示例数据库可于此处找到:
+
+[[https://skillexamples.herokuapp.com/]]
+
+== 动态示例: ==
+* [[炼金术士(Alchemist)|_Example Alchemist]]
+* [[诗人(Bard)|_Example Bard]]
+* [[猎人(Hunter)|_Example Hunter]]
+* [[游侠(Ranger)|_Example Ranger]]
+
+== 代码示例 ==
+* [[技能|Example/Skill]]
