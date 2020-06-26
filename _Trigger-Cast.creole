@@ -1,14 +1,14 @@
-=== Activation ===
-Child effects are activated when a player casts the skill using any of the casting methods.
+=== 激活方式 ===
+当玩家通过任意方式释放一个技能后, 激活子组件.
 
-=== Options ===
-This trigger doesn't have any options.
+=== 选项 ===
+这个目标选择器没有配置项
 
-=== Details ===
-* Required to make a skill able to be cast
-* Automatically checks for cooldowns and mana cost before activation
-* The [[Cancel|_Mechanic Cancel]] mechanic will not do anything to this trigger
+=== 详细信息 ===
+* 需要使技能能够被主动施法(非被动技能)
+* 激活前自动检查冷却时间和法力消耗(即成功施法后才会被激活)
+* [[取消(Cancel) 机制|_Mechanic Cancel]] 对此触发器无效
 
-=== Usage Examples ===
-* [[Blink|https://skillexamples.herokuapp.com/?Blink]]
-* [[Repulse|https://skillexamples.herokuapp.com/?Repulse]]
+=== 使用示例 ===
+* [[闪烁(Blink)|https://skillexamples.herokuapp.com/?Blink]]
+* [[击退(Repulse)|https://skillexamples.herokuapp.com/?Repulse]]

@@ -1,14 +1,14 @@
-=== Condition ===
+=== 触发条件(Condition) ===
 Child components are applied to each target if a chance roll succeeds
 
-=== Options ===
-|= Name |= YAML Key |= Type |= Description |
-| Type | type | [[Dropdown|_Option Dropdown]] | Whether to check the elevation as a coordinate or the difference between the caster and the target's elevation |
-| Min Value | min-value | [[Scaling Number|_Option Scaling Number]] | The minimum elevation or elevation difference |
-| Max Vale | max-value | [[Scaling Number|_Option Scaling Number]] | The maximum elevation or elevation difference |
+=== 选项 ===
+|= 选项名 |= YAML 键 |= 类型 |= 描述 |
+| 类型(Type) | type | [[下拉列表|_Option Dropdown]] | 是否将高度视为坐标(绝对值)或施法者与目标之间的高度差(相对值)检查 |
+| 最小值(Min Value) | min-value | [[标度数字|_Option Scaling Number]] | 高度或高度差的最小值 |
+| 最大值(Max Value) | max-value | [[标度数字|_Option Scaling Number]] | 高度或高度差的最大值 |
 
-=== Description ===
-* The "Difference" type uses the value (targetY - casterY) so positive would mean the target is higher up than the caster
+=== 介绍 ===
+* "高度差(Difference)" 判断的值 (目标的 Y 坐标 - 施法者的 Y 坐标) 若为正数即目标的位置高于施法者
 
-=== Usage Examples ===
--- To be added --
+=== 使用示例 ===
+-- 即将到来(原文如此) --

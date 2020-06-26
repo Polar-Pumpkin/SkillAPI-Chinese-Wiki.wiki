@@ -1,10 +1,10 @@
-=== Accepted Values ===
-Accepts anything
+=== 接受的值 ===
+任何值
 
-=== Appearance ===
-A single text box
+=== 表现形式 ===
+一个文本框
 
 {{https://people.rit.edu/sms6462/mc/img/stringOption.png}}
 
-=== Details ===
-* If a "Regex" option is also present and set to true, the text is treated as a [[regular expression|https://en.wikipedia.org/wiki/Regular_expression]]
+=== 详细信息 ===
+* 若存在 "Regex" 选项并将其设置为 true, 则将文本视为 [[正则表达式|https://en.wikipedia.org/wiki/Regular_expression]]

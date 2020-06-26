@@ -1,17 +1,17 @@
 == 添加单一技能 ==
-| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/SaveSkillButton.png}} | Click on the "Save Skill" button in the skill effect editor. This will download the .yml file for you. |
-| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/skillsFolder.png}} | Now just place that .yml file into the folder at \\{{{plugins > SkillAPI > dynamic > skill}}} \\ See the image to the left for an example. 
+| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/SaveSkillButton.png}} | 在编辑器中点击 "保存技能(Save Skill)" 按钮. 将会自动发起 .yml 配置文件的下载. |
+| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/skillsFolder.png}} | 现在只需要将下载到的 .yml 文件放到 \\{{{plugins > SkillAPI > dynamic > skill}}} \\ 文件夹中即可. 左侧图片为示例. 
 | _______________________________ 
 
 == 添加单一职业 ==
-| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/SaveClassButton.png}} | Click on the "Save Class" button at the bottom when editing the class. This will download the .yml for you. |
-| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/classFolder.png}} | Now just place that .yml file into the folder at \\{{{plugins > SkillAPI > dynamic > class}}} \\ See the image to the left for an example.  |
+| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/SaveClassButton.png}} | 在编辑职业时中点击 "保存职业(Save Class)" 按钮. 即可为您生成 .yml 配置文件并下载. |
+| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/classFolder.png}} | 现在只需将 .yml 文件放入 \\{{{plugins > SkillAPI > dynamic > class}}} \\ 文件夹即可. 看看左侧的图片吧, 是一个示例.   |
 | _______________________________
 
-== Adding all at once ==
-| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/BackupButton.png}} | Click on the "Backup All Data" button at the top right of the editor. This will give you two .yml files that contain the data for all skills and classes you've made. |
-| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/dynamicFolder.png}} | Now just place both .yml files into the folder at \\{{{plugins > SkillAPI > dynamic}}} \\ See the image to the left for an example. Overwrite existing files and make sure the names are correct. |
+== 一次添加所有内容 ==
+| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/BackupButton.png}} | 点击位于编辑器右上方的 "保存所有数据(Backup All Data)" 按钮. 将会为您下载包含了您在编辑器中创建的职业或技能的所有内容的两个 .yml 配置文件. |
+| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/dynamicFolder.png}} | 将两个 .yml 文件都放入 \\{{{plugins > SkillAPI > dynamic}}} \\ 文件夹中. 左侧图片是供您参考的示例. 请确认覆盖了先前存在的文件, 并且文件名正确且一致. |
 | _______________________________
 
-== Run the server ==
-Once you've done one of the above methods, run your server and the files you copied over should load in and be available to use!
+== 启动服务器 ==
+当您完成了上方所述的三种方法任意其一后, 启动您的服务器, 您所放入的文件中的内容都会被加载至插件中, 并且可以使用!

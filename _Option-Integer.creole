@@ -1,10 +1,10 @@
-=== Accepted Values ===
-Any integer number (e.g. -5, 27, etc.)
+=== 接受的值 ===
+任何整数值 (例如 -5, 27, 等等.)
 
-=== Appearance ===
-A single text box
+=== 表现形式 ===
+一个文本框
 
 {{https://people.rit.edu/sms6462/mc/img/integerOption.png}}
 
-=== Details ===
-* If an invalid value is provided, this will default to a vale depending on the component
+=== 详细信息 ===
+* 若提供了一个无效的非法值, 将会被修改为组件所提供的默认值

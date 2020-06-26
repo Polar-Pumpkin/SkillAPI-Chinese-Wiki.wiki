@@ -1,46 +1,46 @@
-=== Effect ===
-Plays an advanced particle animation based on formulas.
+=== 效果 ===
+基于公式释放动画化的高级粒子效果.
 
-=== Options ===
-|= Name |= YAML Key |= Type |= Description |
-| Effect Key | effect-key | [[String|_Option String]] | The key to refer to this effect by. This can be used in the [[Cancel Effect Mechanic|_Mechanic Cancel Effect]]. Note: this must be unique to other effects as the first effect to play for a given key is cached and will overwrite other effects with the same key. |
-| Duration | duration | [[Scaling Time|_Option Scaling Time]] | How long the effect should play for |
-| Shape | -shape | [[String|_Option String]] | The pattern defined in [[effects.yml|https://github.com/Eniripsa96/SkillAPI/wiki/Default-Configs#effectsyml]] for the arrangement of particles each tick |
-| Shape Direction | -shape-dir | [[Dropdown|_Option Dropdown]] | The direction to align the particle shape (XZ being flat) |
-| Shape Size | -shape-size | [[String|_Option String]] | The formula to use for how large the shape is. See below for available variables |
-| Animation | -animation | [[String|_Option String]] | The pattern defined in [[effects.yml|https://github.com/Eniripsa96/SkillAPI/wiki/Default-Configs#effectsyml]] for the particles to follow |
-| Animation Direction | -anim-dir | [[Dropdown|_Option Dropdown]] | The direction to align the path (XZ being flat) |
-| Animation Size | -anim-size | [[String|_Option String]] | The formula to use for how large the path is. See below for available variables |
-| Interval | -interval | [[Integer|_Option Integer]] | How often to play particles in ticks |
-| View Range | -view-range | [[Integer|_Option Integer]] | How far away the particles can be seen from |
-| Particle Type | -particle-type | [[Dropdown|_Option Dropdown]] | The type of particle to show |
-| Particle Num | -particle-num | [[Integer|_Option Integer]] | Integer data for packet particles |
-| DX | -particle-dx | [[Number|_Option Number]] | The "X" or red value for packet particles |
-| DY | -particle-dy | [[Number|_Option Number]] | The "Y" or green value for packet particles |
-| DZ | -particle-dz | [[Number|_Option Number]] | The "Z" or blue value for packet particles |
-| Speed | -particle-speed | [[Number|_Option Number]] | The "speed" value of packet particles |
+=== 选项 ===
+|= 选项名 |= YAML 键 |= 类型 |= 描述 |
+| 特效的唯一 ID(Effect Key) | effect-key | [[字符串|_Option String]] | 用于指向该特效的唯一 ID. 可以用于 [[取消特效(Cancel Effect)机制|_Mechanic Cancel Effect]]. 请注意: 该值必须独一无二, 否则会播放使用该 ID 首次释放的粒子特效, 且覆写其他同时使用该 ID 的粒子特效. |
+| 持续时间(Duration) | duration | [[标度时间|_Option Scaling Time]] | 特效应播放多长时间 |
+| 形状(Shape) | -shape | [[字符串|_Option String]] | 于 [[effects.yml|https://github.com/Eniripsa96/SkillAPI/wiki/Default-Configs#effectsyml]] 中定义的特效样式, 用于表示每个游戏刻中的粒子排列 |
+| 形状方向(Shape Direction) | -shape-dir | [[下拉列表|_Option Dropdown]] | 对齐粒子形状的方向 (XZ 平面) |
+| 形状大小(Shape Size) | -shape-size | [[字符串|_Option String]] | 用于计算该形状大小的公式. 请参阅下面的可用变量 |
+| 动画(Animation) | -animation | [[字符串|_Option String]] | 于 [[effects.yml|https://github.com/Eniripsa96/SkillAPI/wiki/Default-Configs#effectsyml]] 中定义的特效动画, 粒子将跟随定义的路径移动 |
+| 动画方向(Animation Direction) | -anim-dir | [[下拉列表|_Option Dropdown]] | 对齐路径的方向 (XZ 平面) |
+| 动画大小(Animation Size) | -anim-size | [[字符串|_Option String]] | 用于计算该动画路径大小的公式. 请参阅下面的可用变量 |
+| 时间间隔(Interval) | -interval | [[整数|_Option Integer]] | 两次播放动画间的间隔游戏刻 |
+| 可视距离(View Range) | -view-range | [[整数|_Option Integer]] | 最远可看到该粒子特效的视距 |
+| 粒子类型(Particle Type) | -particle-type | [[下拉列表|_Option Dropdown]] | 用于展示的粒子类型 |
+| 粒子数据值(Particle Num) | -particle-num | [[整数|_Option Integer]] | 用于粒子数据包的整数数据值 |
+| DX | -particle-dx | [[数字|_Option Number]] | 粒子数据包的 "X" 或 红色 数据值 |
+| DY | -particle-dy | [[数字|_Option Number]] | 粒子数据包的 "Y" 或 绿色 数据值 |
+| DZ | -particle-dz | [[数字|_Option Number]] | 粒子数据包的 "Z" 或 蓝色 数据值 |
+| 速度(Speed) | -particle-speed | [[数字|_Option Number]] | 粒子数据包的 "speed" 数据值 |
 
-=== Details ===
-The animation and shape formulas can use the following variables:
-|= Variable |= Description |
-| t | domain * currentStep / step |
-| p | currentStep / step |
-| c | cos(Math.PI * 2 * domain * currentStep / step) |
-| s | sin(Math.PI * 2 * domain * currentStep / step) |
-| x | base X value |
-| y | base Y value |
-| z | base Z value |
-| v | level of the effect (associated skill level) |
+=== 介绍 ===
+动画及形状所需的计算公式可以使用以下变量:
+|= 变量名 |= 介绍 |
+| t | domain * 当前 step / step |
+| p | 当前 step / step |
+| c | cos(Math.PI * 2 * domain * 当前 step / step) |
+| s | sin(Math.PI * 2 * domain * 当前 step / step) |
+| x | 中心 X 值 |
+| y | 中心 Y 值 |
+| z | 中心 Z 值 |
+| v | 特效等级 (即相关的技能等级)) |
 
-=== Using Effects.yml ===
-Each entry in effects.yml has 7 options:
-| formula | Equation for determining the locations of particles
-| steps | how many positions to go through
-| copies | how many times to copy the particles (will be copied symmetrically around the center
-| domain | rotation that the formula goes through (0 is a straight line, 1 is a full circle) 
-| x | offset in the x direction
-| y | offset in the y direction
-| z | offset in the z direction
+=== 使用 Effects.yml ===
+effects.yml 中的每一个配置节都应含有 7 个子配置项:
+| formula | 确定粒子位置的方程式
+| steps | 跳过多少个位置坐标
+| copies | 复制粒子多少次 (将围绕中心对称复制)
+| domain | 公式计算时的旋转角度 (0 表示直线, 1 是一个完整的圆) 
+| x | 于 x 轴方向上的偏移量
+| y | 于 y 轴方向上的偏移量
+| z | 于 z 轴方向上的偏移量
 
-=== Usage Examples ===
--- To be added --
+=== 使用示例 ===
+-- 即将到来(原文如此) --

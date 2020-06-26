@@ -1,11 +1,11 @@
-=== Accepted Values ===
-Must be one of the options provided in the dropdown in the editor most of the time
+=== 接受的值 ===
+大多数情况下, 必须是编辑器下拉菜单中所提供的选项之一
 
-=== Appearance ===
-A combo box with a list of accepted values
+=== 表现形式 ===
+一个带有可选值列表的组合框
 
 {{https://people.rit.edu/sms6462/mc/img/dropdownOption.png}}
 
-=== Details ===
-* Options provided are not case-sensitive in case of manual edits
-* Options corresponding to Bukkit/Minecraft enums (such as particle types, materials, etc.) can be manually set to an option not in the editor and it will work, given it's a valid enum value
+=== 详细信息 ===
+* 手动编辑内容时, 对先前提供的选项不区分大小写
+* 与 Bukkit/Minecraft 枚举中对应的选项 (例如 粒子类型, Material, 等等.) 可以手动设置为编辑器中未提供的选项, 有效且可以正常工作.

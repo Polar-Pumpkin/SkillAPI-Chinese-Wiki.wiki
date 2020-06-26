@@ -1,14 +1,14 @@
-=== Condition ===
-Child components are applied to each target if a chance roll succeeds
+=== 触发条件(Condition) ===
+如果成功随机命中几率, 将会将其子组件的效果应用于目标
 
-=== Options ===
-|= Name |= YAML Key |= Type |= Description |
-| Chance | chance | [[Scaling Number|_Option Scaling Number]] | The percentage chance to apply child effects |
+=== 选项 ===
+|= 选项名 |= YAML 键 |= 类型 |= 描述 |
+| 几率(Chance) | chance | [[标度数字|_Option Scaling Number]] | 将其子组件效果应用于目标的几率 |
 
-=== Description ===
-* The chance is read as a percentage, meaning 25 would be treated as a 25% or 1 in 4 chance
-* A chance of 0 or less will never apply children
-* A chance of 100 or more will always apply children
+=== 介绍 ===
+* 几率将被视为一个百分数来读取, 这意味着 25 将被读为 25% 或 1/4 几率
+* 几率为 0 或更小的值将代表其子组件永远不会生效
+* 几率为 100 或更大的值代表其子组件每次都会生效
 
-=== Usage Examples ===
--- To be added --
+=== 使用示例 ===
+-- 即将到来(原文如此) --

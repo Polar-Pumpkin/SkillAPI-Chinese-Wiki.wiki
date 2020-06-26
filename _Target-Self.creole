@@ -1,12 +1,12 @@
-=== Targets ===
-Applies child effects to the caster
+=== 目标选择 ===
+将施法者作为目标传递至子组件.
 
-=== Options ===
-This target has no options
+=== 选项 ===
+这个目标选择器没有配置项
 
-=== Details ===
-* The default target for most triggers is the caster, so this isn't needed most of the time
-* If used within an AOE target, this will apply effects onto the caster for each target affected
+=== 详细信息 ===
+* 大多数触发器的默认目标都是施法者, 所以并不是很频繁地需要使用该目标选择器
+* 若在一个 AOE 目标选择器内使用, 将会把每个目标应当受到的效果全部叠加在施法者身上
 
-=== Usage Examples ===
--- To be added --
+=== 使用示例 ===
+-- 即将到来(原文如此) --

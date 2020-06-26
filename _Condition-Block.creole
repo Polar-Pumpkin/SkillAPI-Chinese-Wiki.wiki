@@ -1,13 +1,13 @@
-=== Condition ===
-Child components are applied to each target standing on a block fulfilling to the requirements
+=== 触发条件(Condition) ===
+将其子组件的效果应用于每一个站在指定的实体方块上的目标
 
-=== Options ===
-|= Name |= YAML Key |= Type |= Description |
-| Type | type | [[Dropdown|_Option Dropdown]] | Whether to check for being on or off a type of block |
-| Material | material | [[Dropdown|_Option Dropdown]] | The block type to look for |
+=== 选项 ===
+|= 选项名 |= YAML 键 |= 类型 |= 描述 |
+| 类型(Type) | type | [[下拉列表|_Option Dropdown]] | 是否检查站在/不站在指定的方块上 |
+| 物品类型(Material) | material | [[下拉列表|_Option Dropdown]] | 需要寻找的方块类型 |
 
-=== Description ===
-* Block types are according to the [[Material enum|https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html]]
+=== 介绍 ===
+* 方块类型基于 [[Material 枚举|https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html]]
 
-=== Usage Examples ===
--- To be added --
+=== 使用示例 ===
+-- 即将到来(原文如此) --

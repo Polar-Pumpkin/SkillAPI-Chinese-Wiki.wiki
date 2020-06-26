@@ -1,13 +1,13 @@
-=== Condition ===
-Child components are applied to each player target if they are crouching or not according to the settings.
+=== 触发条件(Condition) ===
+将其子组件的效果应用于每一个蹲下/未蹲下(取决于选项设置)的玩家目标
 
-=== Options ===
-|= Name |= YAML Key |= Type |= Description |
-| Crouching | crouch | [[Boolean|_Option Boolean]] | Whether or not the target should be crouching |
+=== 选项 ===
+|= 选项名 |= YAML 键 |= 类型 |= 描述 |
+| 是否蹲下(Crouching) | crouch | [[布尔值|_Option Boolean]] | 目标是否应该蹲下 |
 
-=== Description ===
-* Crouching is sneaking (shift click)
-* Can be used with the [[Crouch|_Trigger Crouch]] to handle both cases
+=== 介绍 ===
+* 蹲下就是潜行 (默认为 Shift)
+* 可以与 [[潜行|_Trigger Crouch]] 触发器搭配使用来处理两种情况
 
-=== Usage Examples ===
--- To be added --
+=== 使用示例 ===
+-- 即将到来(原文如此) --

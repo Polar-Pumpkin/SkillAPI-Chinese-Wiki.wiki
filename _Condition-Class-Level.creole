@@ -1,13 +1,13 @@
-=== Condition ===
-Child components are applied to each target if the caster meets the class requirement
+=== 触发条件(Condition) ===
+若施法者满足职业等级要求, 将其子组件的效果应用于目标
 
-=== Options ===
-|= Name |= YAML Key |= Type |= Description |
-| Min Level | min-level | [[Integer|_Option Integer]] | The minimum required class level |
-| Max Level | max-level | [[Integer|_Option Integer]] | The maximum required class level |
+=== 选项 ===
+|= 选项名 |= YAML 键 |= 类型 |= 描述 |
+| 最低等级(Min Level) | min-level | [[整数|_Option Integer]] | 职业等级的最低要求 |
+| 最高等级(Max Level) | max-level | [[整数|_Option Integer]] | 职业等级的最高限制 |
 
-=== Description ===
-* Regardless of the targets, this will check the caster's class level
+=== 介绍 ===
+* 无论目标是什么, 都是检查施法者的职业等级
 
-=== Usage Examples ===
--- To be added --
+=== 使用示例 ===
+-- 即将到来(原文如此) --

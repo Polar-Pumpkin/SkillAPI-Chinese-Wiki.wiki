@@ -1,45 +1,45 @@
-== Quick List ==
-* BasicHorizontal
-* BasicVertical
-* LevelHorizontal
-* LevelVertical
-* Requirement
+== 速览列表 ==
+* 基础垂直式(BasicHorizontal)
+* 基础水平式(BasicVertical)
+* 等级垂直式(LevelHorizontal)
+* 等级水平式(LevelVertical)
+* 需求关系式(Requirement)
 
-== Requirement Tree ==
+== 需求关系式技能树 ==
 {{{
 Key: Requirement
 }}}
-{{http://dev.bukkit.org/thumbman/images/64/755/600x401/requirementTree.jpg.-m1.png|Requirement Tree Controller}}
+{{http://dev.bukkit.org/thumbman/images/64/755/600x401/requirementTree.jpg.-m1.png|需求关系式技能树调节器}}
 
-This is the default arrangement that helps display skill chains while not having its available space exhausted by unchained skills. It is best for classes that do not have complicated skill requirement chains. The best results are when no skills are required by more than 2 skills. 
+这是技能树的默认排列方式有助于显示整个技能链条而不会因为未被链上的技能而耗尽显示空间. 该显示方式最适用于没有复杂的技能相互需求关系链的职业技能. 最好是不存在超过两个高级技能同时需求同一个先前技能. 
 
-The key for this tree in the config is "RequirementTree" (or just any invalid name since it defaults to this) 
+该显示方式在配置文件中的键值为 "RequirementTree" (或任何无效值, 因为它默认为此排列方式) 
 
-A requirement tree takes any skills not related to any others and puts them on the left hand side in ascending level requirement order. It uses up only the number of columns it needs to (3 are shown in the above diagram but generally it will be less than that). 
+该树将未被链入需求关系链条的技能按照等级需求的升序顺序排列在左侧. 它只使用它所需的最少列数(上图中使用了 3 列, 但是通常会少于 3 个). 
 
-The rest are arranged in their chain order on the right hand side, starting with the skills that don't require other skills but are required by others. These use the rest of the columns in the grid except the one column spacing between the unchained and chained skills. For example, if you have a skill chain of Punch > Kick > Throw, punch would be along the top with Kick right below Punch and then Throw right below Kick. If there are multiple skills that require the same one, the second shifts everything else in that tier to the right so it can fit. If there are too many skills in one tier, it will wrap onto the next row and lower how many tiers you can have by one as a result. 
+其余技能按链条顺序, 从不需求其他技能, 却被高级技能所需求的基础技能开始, 从右侧开始排列. 除了与未链入的技能中的一列间距, 链条中的技能将会使用剩余的空列来排列显示. 举个例子, 如果您有一条 冲撞 -> 踢飞 -> 投掷 的技能链条, 冲撞将在某一列的顶部, 踢飞在其下, 而投掷则在踢飞的下方显示. 如果有多个高级技能需求了同一个先前技能, 则第二个需求该技能的高级技能将会把该层级中的其他技能都挤向右移动, 以保证排列整齐. 如果一个层级中的技能太多, 它将会移动到下一列显示, 从而降低您一个 Gui 界面中可以显示的技能层级数. 
 
-== Level Horizontal Tree ==
-This tree arranges skills by their initial level requirement. It takes the maximum level requirement, and breaks up each column into level ranges. Skills are placed into the tiers and then arranged in those tiers depending on where their required skills are in previous tiers. 
+== 等级垂直式技能树 ==
+此树按照初始等级要求来排列技能. 它找到最大级别需求, 将每一列细分为级别范围. 技能被按照其等级需求放置到对应的列中, 同时根据其先前技能在上一列的位置确定该技能在本列的位置.
 
-While this structure tends to allow for many more skills with a less organized arrangement, having too many skills in one of the last tiers can cause it to overflow fairly easily. Due to this, this arrangement is better for skill systems with fairly evenly distributed skills level-wise without too much branching. 
+尽管这种结构倾向于以较少的组织形式显示更多的技能, 但在最后一列中显示太多的技能会使其很容易溢出. 出于此问题, 这种排列方式更适用于技能在等级梯度中平均分布, 没有太多分支的技能系统. 
 
-== Level Vertical Tree ==
-This arrangement is essentially the same as the Level Horizontal Tree except arranged vertically instead of horizontally. This change reduces the amount of level tiers and increases the amount of skills that can fit into each one. This would be better for skill systems with lower maximum required levels. 
+== 等级水平式技能树 ==
+除了是水平排列而不是垂直排列外, 此排列与 "垂直式技能树" 基本相同. 这样更改减少了技能梯度分组的数量, 但是增加了每一分组可以显示的技能数量. 该排列方式更适用于最大等级需求更低的技能系统. 
 
-== Basic Horizontal Tree ==
+== 基础垂直式技能树 ==
 {{{
 Key: BasicHorizontal 
 }}}
-{{http://dev.bukkit.org/thumbman/images/64/756/600x401/basicHorizontalTree.jpg.-m1.png|Basic Horizontal Tree Arrangement}}
+{{http://dev.bukkit.org/thumbman/images/64/756/600x401/basicHorizontalTree.jpg.-m1.png|基础垂直式技能树的排列方式}}
 
-This is the old arrangement for the plugin which is for displaying skill requirement chains. It can run out of room quickly when there are unchained skills or skills that are required by more than one skill. This tree works best when there's a few base chain skills with only one skill that requires any other skill. 
+这是插件的一种用于显示技能相互关系链条的旧显示方式. 它在存在无法关联入链条的技能或某一技能需要同时解锁超过一个先前技能时的情况下很快就会耗尽 Gui 的显示空间. 当只存在简单技能链条且每个技能只需要解锁一个先前技能时, 此显示方式最好用. 
 
-This tree arranges skills by their requirements, strictly aligning them to the right of what they require. If there are multiple skills that require the same one, the additional ones will reserve their own row in the skill tree (which uses up the space very fast). This tree should likely not commonly be used unless you have long skill requirement chains that don't branch out into multiple skills on any given tier or you prefer the more organized structure of it with a fewer number of skills. 
+此树通过技能的解锁需求来排列, 将技能严格地对其在其先前技能地右侧. 若有多个技能需求了同一个先前技能, 额外的技能(即第二个需求此先前技能的高级技能)将会额外分行显示(这样很快就会耗尽显示空间). 除非您有较长的技能链条且不会在某一层级上分支出多项技能, 或者您更喜欢结构性更强且技能较少的排列, 否则通常不会用到此种显示方式的技能树. 
 
 
-== Basic Vertical Tree ==
+== 基础水平式技能树 ==
 {{{
 Key: BasicVertical 
 }}}
-This tree is very similar to the basic horizontal tree, just laid vertically instead of horizontally. This change increases the amount of branching you can do, but reduces the amount of tiers that you can have.
+此树与基础垂直式技能树非常相似, 只是水平排列而不是垂直排列. 此更改增加了技能树可以存在的分支数量, 但是减少了可以拥有的层级数量.

@@ -1,87 +1,85 @@
-## Step 1 - Extend CustomTrigger
-To begin, you need to make a java class that implements CustomTrigger. This is the interface provided by SkillAPI and defines the needed methods to work as a trigger.
+## 第 1 步 - 实现 CustomTrigger 接口
+开始创建您的自定义触发器, 您需要创建一个实现了 CustomTrigger 接口的 Java 类. 这是一个由 SkillAPI 提供的接口, 包含所有一个触发器需要正常工作所需的方法.
 ```java
 public class MyTrigger implements CustomTrigger
 ```
-## Step 2 - Implement Methods
-Now that you're implementing the interface, you need to add all the required functions. Your IDE may auto-generate these for you. The methods needed are:
+## 第 2 步 - 实现方法
+现在您实现了接口, 您需要在类中添加所有所需的方法. 您的 IDE 或许会自动生成这些内容. 所需实现的方法有:
 ```java
 /**
- * @return unique key for your component (what is used in skill .yml files)
+ * @return 您的触发器的唯一 ID (您将在技能的 .yml 文件中用到它)
  */
 String getKey();
 
 /**
- * @return class of the event related to the trigger
+ * @return 与触发器有关的事件
  */
 Class<E> getEvent();
 
 /**
- * @return A description for your trigger that's shown in the editor
+ * @return 在编辑器中所展示的您的触发器的简介
  */
 String getDescription();
 
 /**
- * Defines all the user-configurable options in the editor. You can use
- * any of these option types:
- *   - NUMBER > a numeric value with options for base and per level increments
- *   - STRING > a freeform bit of text the user can enter
- *   - DROPDOWN > allows the user to select one item from a predefined list of options
- *   - LIST > allows the user to select one or more items from a predefined list of options 
+ * 定义在编辑器中所有用户可配置的设置选项.
+ * 您可以使用以下任意一种设置选项类型:
+ *   - NUMBER > 一个数字值配置项, 用于设置基础数值和每级提升的数值
+ *   - STRING > 玩家可自由输入的一串字符串
+ *   - DROPDOWN > 允许用户从预定义的配置项列表中选取其中一项
+ *   - LIST > 允许用户从预定义的配置项列表中选取一项或多项内容 
  * 
- * More details can be seen in the JavaDocs <a href="http://eniripsa96.github.io/SkillAPI/javadoc/?com.sucy.skill.dynamic.custom:EditorOption">here</a>
+ * 更多详细信息可于 <a href="http://eniripsa96.github.io/SkillAPI/javadoc/?com.sucy.skill.dynamic.custom:EditorOption">JavaDocs</a> 中查阅
  *
- * @return settings to show in the editor
+ * @return 在编辑器中显示的可配置的设置项列表
  */
 List<EditorOption> getOptions();
 
 /**
- * Uses information from the event and settings to determine whether or not the
- * trigger is applicable to the given occurrence. For example, a trigger handling
- * when something is damaged may only return true if the amount of damage dealt
- * is higher than a certain threshold which could come from the skill settings.
+ * 使用事件中的信息和触发器本身的设置来决定是否触发该触发器以执行下一步内容.
+ * 举个例子, 一个触发器处理当某物被攻击且造成的伤害高于某个阈值(可能来自技能设置)时返回 true.
  *
- * @param event - the event your trigger handles
- * @param level - the level of the owning skill
- * @param settings - settings defined by the owning skill
- * @return true if the skill should activate, false otherwise
+ * @param event - 该触发器处理的事件
+ * @param level - 所属技能的等级
+ * @param settings - 所属技能中所定义的设置数据
+ * @return 若条件满足, 返回 true 以激活技能, 其他情况下返回 false
  */
 boolean shouldTrigger(final E event, final int level, final Settings settings);
 
 /**
- * Reads data from the event and provides values to the caster's value data. This can be used within
- * skills for more flexible effects. An example of this in base triggers is the Launch trigger providing
- * the speed a projectile was launched so mechanics can replace it with equally-fast projectiles.
+ * 从事件中读取数据然后向施法者的属性值中提供数据. 
+ * 可以在技能内中使用以实现更灵活的效果. 其中一种示例为基本触发器中的 Launch(射击) 触发器会提供被发射出的投掷物的速度,
+ * 因此机制可以用等速的其他投掷物来替换它.
  *
- * @param event event details
- * @param data caster's value data to populate
+ * @param event 事件实例
+ * @param data 需要填充的施法者的属性数据
  */
 void setValues(final E event, final Map<String, Object> data);
 
 /**
- * Determines who would be considered the caster based on the event
+ * 决定事件中谁会被认定为施法者
  *
- * @param event event details
- * @return the one to apply the trigger for
+ * @param event 事件实例
+ * @return 需要将触发器应用其上的实例
  */
 LivingEntity getCaster(final E event);
 
 /**
- * Fetches who would be the target based on the event
+ * 根据事件获取谁将成为目标
  *
- * @param event event details
- * @param settings skill settings
- * @return the one being affected by the trigger (initial target)
+ * @param event 事件实例
+ * @param settings 技能设置数据
+ * @return 被触发器影响到的目标 (初始目标)
  */
 LivingEntity getTarget(final E event, final Settings settings);
 ```
-## Step 3 - Include the trigger in your SkillPlugin method
-See [Coding Plugins](https://github.com/Eniripsa96/SkillAPI/wiki/_Tutorial-Coding-Plugins#step-4---provide-dynamic-components)
-## Step 4 - Test
-Start up your server after finishing the above and your trigger should be loaded into SkillAPI. Check the file at `plugins/SkillAPI/tool-config.json` and your trigger along with its settings should be in the file. Drop that JSON file into the dynamic editor and your trigger should now be an option in the tool. Make a skill with your trigger and try it out!
+## 第 3 步 - 将触发器包含在您的 SkillAPI 子插件的对应方法中
+请查阅 [开发子插件](https://github.com/Eniripsa96/SkillAPI/wiki/_Tutorial-Coding-Plugins#step-4---provide-dynamic-components)
+## 第 4 步 - 测试
+在完成上述步骤后启动您的测试服, 此时您的触发器应当已经被加载入 SkillAPI. 检查位于 `plugins/SkillAPI/tool-config.json` 的配置文件, 您的触发器及其可配置项应位于文件中. 将该 JSON 文件拖入动态编辑其中, 您的触发器应当已成为编辑器的一个可选项目. 使用您的触发器创造一个技能然后试一试吧!
 
-## Example
-Here is a recreation of the Skill Damage trigger with all of its options:
+## 示例触发器
+这是一个带有所有可配置项的 技能伤害(Skill Damage) 触发器的重制版示例:
 ```java
 import com.google.common.collect.ImmutableList;
 import com.sucy.skill.api.Settings;

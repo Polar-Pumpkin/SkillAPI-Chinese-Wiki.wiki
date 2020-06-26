@@ -1,14 +1,14 @@
-=== Activation ===
-Child effects are activated when the caster dies
+=== 激活方式 ===
+当施法者死亡时, 激活子组件.
 
-=== Options ===
-|= Name |= YAML Key |= Type |= Description |
-| Mana | mana | [[Boolean|_Option Boolean]] | Whether or not to use the mana cost before triggering |
-| Cooldown | cooldown | [[Boolean|_Option Boolean]] | Whether or not to check cooldowns before triggering |
+=== 选项 ===
+|= 选项名 |= YAML 键 |= 类型 |= 描述 |
+| 法力检查(Mana) | mana | [[布尔值|_Option Boolean]] | 触发前是否扣除法力 |
+| 冷却检查(Cooldown) | cooldown | [[布尔值|_Option Boolean]] | 触发前是否检查冷却时间 |
 
-=== Details ===
-* Death is also covered in the [[Cleanup|_Trigger Cleanup]] trigger, so this should only be for effects specific to death
-* The [[Cancel|_Mechanic Cancel]] mechanic will not do anything to this trigger
+=== 详细信息 ===
+* 触发器 [[效果清除(Cleanup)|_Trigger Cleanup]] 也包含了施法者死亡的情况, 所以该触发器应当在特殊针对于死亡时才使用
+* [[取消(Cancel) 机制|_Mechanic Cancel]] 对此触发器无效
 
-=== Usage Examples ===
--- To be added --
+=== 使用示例 ===
+-- 即将到来(原文如此) --

@@ -1,15 +1,15 @@
-=== Activation ===
-Child effects are activated when a player logs in, respawns, or unlocks the skill
+=== 激活方式 ===
+当玩家登录, 重生或解锁技能时， 激活子组件.
 
-=== Options ===
-This trigger doesn't have any options
+=== 选项 ===
+这个目标选择器没有配置项
 
 === Details ===
-* Only applies on login or respawn if the skill was already unlocked
-* This is the only trigger that should ever contain the [[Passive|_Mechanic Passive]]
-* The [[Cancel|_Mechanic Cancel]] mechanic will not do anything to this trigger
+* 技能已经解锁后仅登录或重生时激活
+* 这是唯一应该用于触发[[被动(Passive)|_Mechanic Passive]]技能的触发器
+* [[取消(Cancel) 机制|_Mechanic Cancel]] 对此触发器无效
 
-=== Usage Examples ===
-* [[Light Feet|https://skillexamples.herokuapp.com/?Light%20Feet]]
-* [[Motivation|https://skillexamples.herokuapp.com/?Motivation]]
-* [[Regeneration|https://skillexamples.herokuapp.com/?Regeneration]]
+=== 使用示例 ===
+* [[微波步(Light Feet)|https://skillexamples.herokuapp.com/?Light%20Feet]]
+* [[不屈意志(Motivation)|https://skillexamples.herokuapp.com/?Motivation]]
+* [[焕发新生(Regeneration)|https://skillexamples.herokuapp.com/?Regeneration]]

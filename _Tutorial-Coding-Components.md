@@ -1,73 +1,71 @@
-## Step 1 - Extend CustomEffectComponent
-To begin, you need to make a java class that extends CustomEffectComponent. This is the base class provided by SkillAPI and defines the needed methods to work as a dynamic component.
+## 第 1 步 - 继承 CustomEffectComponent 类
+一切的开始, 起源于一个继承了 CustomEffectComponent 类的 Java 类. 这是一个由 SkillAPI 提供的模板, 已经定义了作为一个动态组件的所有所需方法.
 ```java
 public class MyMechanic extends CustomEffectComponent
 ```
-## Step 2 - Implement Methods
-Now that you're implementing the interface, you need to add all the required functions. Your IDE may auto-generate these for you. The methods needed are:
+## 第 2 步 - 实现方法
+现在您需要实现这个接口, 需要添加所有所需的方法. 你的 IDE 也许会为您自动生成这些方法. 所需的方法有:
 ```java
 /**
- * @return unique key for your component (what is used in skill .yml files)
+ * @return 您的组件的唯一 ID (在技能的 .yml 文件中会用到)
  */
 String getKey();
 
 /**
- * There are three options you should choose between here. While this is mostly
- * for organization, there's also slight behavior differences for mechanics in particular.
- *   CONDITION - meant for components checking whether or not a target meets certain criteria
- *   MECHANIC - meant for components doing something to the current target(s)
- *   TARGET - meant for components that are to select new targets
+ * 您应该在这三种类型中选其一. 尽管这主要是针对分组的, 实际上对于机制, 也有细微的行为差别.
+ *   CONDITION - 该组件用于检查目标是否满足一定条件
+ *   MECHANIC - 该组件对特定目标(群)执行一定动作
+ *   TARGET - 该组件用于选定新的目标
  *
- * Mechanics are the only type by default to not allow for child components. To override this,
- * implement the method {@link CustomComponent#isContainer()}.
+ * Mechanic(机制)是唯一的默认不允许存在子组件的类型. 若要覆写此设定,
+ * 请实现 {@link CustomComponent#isContainer()} 方法.
  *
- * @return type of the component, describing it's general purpose
+ * @return 动态组件的类型, 用于描述该组件的一般用途
  * @see ComponentType
  */
 ComponentType getType();
 
 /**
- * @return A description for your trigger that's shown in the editor
+ * @return 展示在编辑器中的该组件的描述内容
  */
 String getDescription();
 
 /**
- * Defines all the user-configurable options in the editor. You can use
- * any of these option types:
- *   - NUMBER > a numeric value with options for base and per level increments
- *   - STRING > a freeform bit of text the user can enter
- *   - DROPDOWN > allows the user to select one item from a predefined list of options
- *   - LIST > allows the user to select one or more items from a predefined list of options 
+ * 定义在编辑器中所有用户可配置的设置选项.
+ * 您可以使用以下任意一种设置选项类型:
+ *   - NUMBER > 一个数字值配置项, 用于设置基础数值和每级提升的数值
+ *   - STRING > 玩家可自由输入的一串字符串
+ *   - DROPDOWN > 允许用户从预定义的配置项列表中选取其中一项
+ *   - LIST > 允许用户从预定义的配置项列表中选取一项或多项内容 
  * 
- * More details can be seen in the JavaDocs <a href="http://eniripsa96.github.io/SkillAPI/javadoc/?com.sucy.skill.dynamic.custom:EditorOption">here</a>
+ * 更多详细信息可于 <a href="http://eniripsa96.github.io/SkillAPI/javadoc/?com.sucy.skill.dynamic.custom:EditorOption">JavaDocs</a> 中查阅
  *
- * @return settings to show in the editor
+ * @return 在编辑器中显示的可配置的设置项列表
  */
 List<EditorOption> getOptions();
 
 /**
- * Applies the effects of the component, whether that's filtering out targets
- * as a condition, determining new targets as a targeting component, or 
- * doing something to the current targets as a mechanic component. 
+ * 应用该组件后的效果, 作为一个 Condition(触发条件) 时, 筛选出符合条件的目标, 
+ * 作为一个 Target(目标选择) 时, 定义新的目标,
+ * 或者在作为一个 Mechanic(机制) 时对当前的目标进行一番操作. 
  *
- * The return value is for determining if the skill ran. If the condition
- * cannot run for any reason, you should return false. Otherwise, return true. 
+ * 返回值决定技能是否释放. 不管出于任何原因, 未满足您想要的技能释放条件, 您都应该返回 false. 其他情况下, 返回 true 吧. 
  *
- * @param caster  caster of the skill
- * @param level   level of the skill
- * @param targets targets to execute on
+ * @param caster  技能施法者
+ * @param level   施法技能等级
+ * @param targets 被执行的目标
  *
- * @return true if executed, false if conditions not met
+ * @return 若执行返回 true, 若不满足条件返回 false
  */
 public boolean execute(LivingEntity caster, int level, List<LivingEntity> targets);
 ```
-## Step 3 - Include the component in your SkillPlugin method
-See [Coding Plugins](https://github.com/Eniripsa96/SkillAPI/wiki/_Tutorial-Coding-Plugins#step-4---provide-dynamic-components)
+## Step 3 - 将动态组件包含在您的 SkillAPI 子插件的对应方法中
+请查阅 [开发子插件](https://github.com/Eniripsa96/SkillAPI/wiki/_Tutorial-Coding-Plugins#step-4---provide-dynamic-components)
 ## Step 4 - Test
-Start up your server after finishing the above and your component should be loaded into SkillAPI. Check the file at `plugins/SkillAPI/tool-config.json` and your component along with its settings should be in the file. Drop that JSON file into the dynamic editor and your component should now be an option in the tool. Make a skill with your trigger and try it out!
+在完成上述步骤后启动您的测试服, 此时您的动态组件应当已经被加载入 SkillAPI. 检查位于 `plugins/SkillAPI/tool-config.json` 的配置文件, 您的动态组件及其可配置项应位于文件中. 将该 JSON 文件拖入动态编辑其中, 您的动态组件应当已成为编辑器的一个可选项目. 使用它创造一个技能然后试一试吧!
 
-## Examples
-Here is a recreation of the Skill Damage trigger with all of its options:
+## 示例动态组件
+这是一个带有所有可配置项的 爆炸(Explosion) 机制的重制版示例:
 ```java
 import com.google.common.collect.ImmutableList;
 import com.sucy.skill.dynamic.ComponentType;
@@ -137,7 +135,7 @@ public class CustomExplosionMechanic extends CustomEffectComponent {
 }
 ```
 
-And here's a recreation of the Chance condition:
+然后这是一个 几率(Chance) 触发条件的重制版示例:
 ```java
 import com.google.common.collect.ImmutableList;
 import com.sucy.skill.dynamic.ComponentType;

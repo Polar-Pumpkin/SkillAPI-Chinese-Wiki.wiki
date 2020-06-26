@@ -1,15 +1,15 @@
-== Using Values ==
-| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/value.png}} | Each time you set a value using one of the "Value" mechanics, you can then use those numbers in other effects. To do so, instead of entering a number, enter the value key for one of the effect options. |
+== 使用值 ==
+| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/value.png}} | 每当您使用 "值(Value)" 机制时, 您就可以在其他技能效果中使用该数字. 若要这么做, 不要在需要数字的地方(技能效果的配置项)直接输入一个数字, 使用该机制的ID来取而代之. |
 | _______________________________ 
 
-== Randomness ==
-| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/valueRandom.png}} | Using the "Value Random" mechanic, you can create an element of randomness to spells. The example is a thunderstorm that randomly strikes lightning around the caster. |
+== 随机值 ==
+| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/valueRandom.png}} | 使用 "随机值(Value Random)" 机制, 您就可以创建一个带有随机元素的技能. 该示例演示的是在施法者的周围随机释放雷击. |
 | _______________________________ 
 
-== Increasing Effects ==
-| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/valueAdd.png}} | With "Value Add", you can create effects that grow stronger over time. The example would increase every time the player kills something and remove the stacks after a delay. You can then use that value in mechanics for other skills (or the same one) such as damage or something for interesting stacking buffs. |
+== 增幅效果 ==
+| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/valueAdd.png}} | 使用 "添加值(Value Add)", 您可以创建随着时间而增加的数值. 该示例中的数值将会在玩家每次击杀了其他生物或减少值一段时间后提升. 您就可以在其他技能(或本技能)中的其他机制中使用该值了, 例如伤害数值或其他东西来创造出有趣的可提升的增益效果. |
 | _______________________________ 
 
-== Wave Effects == 
-| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/valueWave.png}} | Similar to the last example, using "Value Add" combined with offsets, you can make effects that continue along a line for a wave-like effect. The example releases a wave of explosions. |
+== 波动效果 == 
+| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/valueWave.png}} | 与上一个示例一样, 将 "添加值(Value Add)" 与偏移搭配起来使用, 您就可以做出属性类似于直线上升或波动状的效果. 该示例是一个爆炸波. |
 | _______________________________ 

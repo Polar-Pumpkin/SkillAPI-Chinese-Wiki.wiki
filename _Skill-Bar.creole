@@ -1,13 +1,13 @@
-Skill bars are a new way to cast skills added in v2.7. These bring traditional RPG skill bars into Minecraft! When first using the skill bars, you will get a quick bar with a bunch of seeds in it that represent unassigned skill slots. 
+技能栏是于 v2.7 版本中添加的释放技能的一种新方式. 该功能为 Minecraft 带来了传统的 RPG 技能栏! 当第一次使用技能栏时, 您将会看到一个带有一堆种子的快捷栏, 代表未分配技能的槽位. 
 
-{{http://dev.bukkit.org/media/images/68/6/skillBar.png|Empty Skill Bar}}
+{{http://dev.bukkit.org/media/images/68/6/skillBar.png|空技能栏}}
 
-Players can assign skills to the bar by hovering over a skill in their skill tree and pressing the number key for the slot to assign it to. The assigned skills will have their icon with their full description placed in the slot so that players can easily tell which one is which. Once the skill is assigned, pressing the same number key while not in an inventory will cast the skill. 
+玩家可以通过在技能树中将指针悬浮至目标技能上, 然后按下对应快捷栏槽位的数字键来为技能栏分配技能. 分配的技能将会以对应的物品徽标包含完整的介绍的形式出现在对应槽位中, 这样玩家易于区分. 分配技能后, 在未打开 GUI 界面的情况下按下对应的数字键即可释放技能. 
 
-{{http://dev.bukkit.org/media/images/68/8/skillTree.png|Skill tree interaction}}
+{{http://dev.bukkit.org/media/images/68/8/skillTree.png|与技能树的交互}}
 
-Players can change the slots used for skills by simply right clicking them. Right clicking a skill slot will remove the indicator and allow items to be placed into it while right clicking a normal slot will move the item from it and turn the slot into a skill slot. 
+玩家可以通过简单的右键来切换技能槽位. 右键一个技能槽位将会移除其上的技能然后允许普通物品放入其中, 而右键一个普通槽位将会移除其中物品并将其转换为一个技能槽为. 
 
-{{http://dev.bukkit.org/media/images/68/7/changedSkillBar.png|Changed skill bar}}
+{{http://dev.bukkit.org/media/images/68/7/changedSkillBar.png|改动技能栏}}
 
-If the bar is ever in the way (like if you want to go build something), there's also the "/class bar" command to disable it until you use the command again (all skill slots return to normal as if the feature was never there). Also, when you switch to creative mode the skill bar is automatically disabled. Your skill setup is saved even when the skill bar is disabled however.
+如果技能栏持久显示 (比如您想去建筑了), 也可以通过 "/class bar" 指令来关闭技能栏, 直到您再执行一次指令来开启 (所有技能槽位都将恢复正常, 好像该功能从不存在似的). 并且, 当您切换至创造模式时, 技能栏会被自动禁用. 尽管技能栏被关闭, 但是您配置的技能序列依然会被保存.

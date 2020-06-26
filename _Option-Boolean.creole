@@ -1,10 +1,10 @@
-=== Accepted Values ===
-Must be either "True" or "False" (not case-sensitive)
+=== 接受的值 ===
+必须为 "True" 或 "False" 两者之一(大小写不敏感)
 
-=== Appearance ===
-A combo box with True and False as the options
+=== 表现形式 ===
+一个带有 True 和 False 选项的组合框
 
 {{https://people.rit.edu/sms6462/mc/img/booleanOption.png}}
 
-=== Details ===
-* If an invalid value is provided, it will be defaulted to one depending on the component
+=== 详细信息 ===
+* 若提供了一个非法的无效值, 将会被修改为组件所提供的默认值

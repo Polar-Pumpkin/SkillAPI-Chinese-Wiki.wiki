@@ -1,11 +1,11 @@
-=== Accepted Values ===
-Must be an integer representing the bit options added together
+=== 接受的值 ===
+必须为一个代表相加的位选项的整数
 
-=== Appearance ===
-A series of checkboxes
+=== 表现形式 ===
+一系列复选框
 
 {{https://people.rit.edu/sms6462/mc/img/binaryListOption.png}}
 
-=== Details ===
-* Each check box corresponds to a bit in an integer
-* The first option's equivalent value is 1, while each one after is twice the previous
+=== 详细信息 ===
+* 每个复选框对应一个整数位
+* 第一个选项的等效值是1, 而其他每个选项的等效值是前一个的两倍

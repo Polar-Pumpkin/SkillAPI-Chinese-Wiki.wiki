@@ -1,20 +1,20 @@
-=== Targets ===
-Applies child elements to all targets in a radius around the current location(s).
+=== 目标选择 ===
+将当前位置指定半径内的所有目标传递至子组件.
 
-=== Options ===
-|= Name |= YAML Key |= Type |= Description |
-| Range | range | [[Scaling Number|_Option Scaling Number]] | How far the cone reaches |
-| Angle | angle | [[Scaling Number|_Option Scaling Number]] | The angle, in degrees, of the cone |
-| Group | group | [[Dropdown|_Option Dropdown]] | The type of targets to affect between allies, enemies, or both |
-| Through Wall | wall | [[Boolean|_Option Boolean]] | Whether or not to grab targets through blocks |
-| Include Caster | caster | [[Boolean|_Option Boolean]] | Whether or not the caster should also be targeted |
-| Max Targets | max | [[Scaling Number|_Option Scaling Number]] | How many targets are allowed to be affected |
+=== 选项 ===
+|= 选项名 |= YAML 键 |= 类型 |= 描述 |
+| 半径(Range) | range | [[Scaling Number|_Option Scaling Number]] | 圆锥区域最远能达到的距离 |
+| 角度(Angle) | angle | [[Scaling Number|_Option Scaling Number]] | 圆锥(扇形)展开的圆心角, 使用角度制 |
+| 目标对象分类(Group) | group | [[下拉列表|_Option Dropdown]] | 目标生物类型, 如敌对, 友好, 或者两者 |
+| 穿墙(Through Wall) | wall | [[布尔值|_Option Boolean]] | 是否穿过方块来抓取目标 |
+| 包含施法者(Include Caster) | caster | [[布尔值|_Option Boolean]] | 是否将施法者计为目标 |
+| 最大目标数量(Max Targets) | max | [[标度数字|_Option Scaling Number]] | 最多允许选择多少个目标 |
 
-=== Details ===
-* The cone is an actual cone, as it calculates distance from the forward direction
-* If it's a child of another AOE target:
-** The child will apply for every target of the parent one
-** Overlapping targets will be affected multiple times
+=== 详细信息 ===
+* 圆锥区域是真正的圆锥形, 因为它计算了与面向方向的距离
+* 如果该组件的子组件依然是一个 AOE 目标选择器:
+** 子组件将会被依次传入该组件获取到的每一个目标
+** 重叠的目标将会被应用多次效果
 
-=== Usage Examples ===
-* [[Funnel|https://skillexamples.herokuapp.com/?Funnel]]
+=== 使用示例 ===
+* [[漏斗(Funnel)|https://skillexamples.herokuapp.com/?Funnel]]

@@ -1,17 +1,17 @@
-=== Targets ===
-Applies child elements to the target being looked at
+=== 目标选择 ===
+将看向的目标传递至子组件.
 
-=== Options ===
-|= Name |= YAML Key |= Type |= Description |
-| Range | range | [[Scaling Number|_Option Scaling Number]] | How far away the target can be |
-| Tolerance | tolerance | [[Scaling Number|_Option Scaling Number]] | How lenient to be for aiming |
-| Group | group | [[Dropdown|_Option Dropdown]] | The type of targets to affect between allies, enemies, or both |
-| Through Wall | wall | [[Boolean|_Option Boolean]] | Whether or not to grab targets through blocks |
-| Include Caster | caster | [[Boolean|_Option Boolean]] | Whether or not the caster should also be targeted |
+=== 选项 ===
+|= 选项名 |= YAML 键 |= 类型 |= 描述 |
+| 长度?(Radius) | radius | [[标度数字|_Option Scaling Number]] | 多大长度(单位: 块)的范围内应用效果 |
+| 宽(Tolerance) | tolerance | [[标度数字|_Option Scaling Number]] | 目标选择区域的宽度 |
+| 目标对象分类(Group) | group | [[下拉列表|_Option Dropdown]] | 目标生物类型, 如敌对, 友好, 或者两者 |
+| 穿墙(Through Wall) | wall | [[布尔值|_Option Boolean]] | 是否穿过方块来抓取目标 |
+| 包含施法者(Include Caster) | caster | [[布尔值|_Option Boolean]] | 是否将施法者计为目标 |
 
-=== Details ===
-* This is relative to the current target(s) and applies for each
+=== 详细信息 ===
+* 该组件与当前目标相对计算, 然后一一传递至子组件
 
-=== Usage Examples ===
-* [[Head Smash|https://skillexamples.herokuapp.com/?Head%20Smash]]
-* [[Powerful Blow|https://skillexamples.herokuapp.com/?Powerful%20Blow]]
+=== 使用示例 ===
+* [[碎颅击(Head Smash)|https://skillexamples.herokuapp.com/?Head%20Smash]]
+* [[巨力打击(Powerful Blow)|https://skillexamples.herokuapp.com/?Powerful%20Blow]]

@@ -1,17 +1,17 @@
-== Description ==
-|{{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/castBook.png}} | Custom Casting uses a skill book (or other item you customize it to be) as the way to access and use skills. Left clicking while holding the book will bring up the "Hover Bar" which lets you hover over skills, see the [[Particle Preview | Particle Preview]] effect, and then click again to cast the skill. Right clicking will bring up the "Instant Bar" which will cast skills as soon as you switch to them. Dropping the book (Q) will open up the "Organizer GUI" which lets players control where their skills are among those skill bars.|
-|{{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/castBars.png}} | Each of the cast bars can have up to 8 skills placed in them for a total of 16 active skills. Since the skill bars also only show up when the player is trying to cast a skill, it still only uses up one slot of the hotbar when not casting skills.|
+== 简介 ==
+|{{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/castBook.png}} | 自定义技能施法通过使用一本技能书 (或其他任何您自定义的物品) 作为玩家释放技能所需的工具. 手持技能树左键会弹出 "悬浮施法栏" 可以让您鼠标悬浮在技能上查阅详细信息, 详细信息请查阅 [[粒子特效辅助预览 | Particle Preview]] 效果, 然后右键技能即可释放. 手持技能书右键将会打开 "即时施法栏"， 将会在您选中物品徽标的同时释放对应技能. 丢弃技能树 (Q) 将会打开 "技能组织界面", 可以让玩家自主配置技能在技能栏中的位置.|
+|{{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/castBars.png}} | 每一个技能释放栏都能放 8 个技能, 最多可以激活 16 个技能. 由于技能栏也仅在玩家尝试施放技能时显示, 在不释放技能时, 它仍然只占用快捷栏的一个槽位.|
 |___________________________________|
 
-== What can be Customized ==
-Skill icons are directly used in the cast bars so they can easily be identified. Also, any of the following details can be changed in config.yml under "Casting":
-|= Setting |= Description |
-| cooldown | Restricts casting too quickly, using the given number of ticks as a cooldown shared among all skills. Cooldowns provided by the cast skill will still apply to that skill normally |
-| cast-indicator | Controls what the [[Particle Previews | Particle Previews]] look like |
-| slot | The slot that the casting book will be placed in |
-| item | The icon used when the player has no available skills that can be cast, basically acting as a placeholder |
-| hover-item | The icon for providing details about how the "Hover Bar" functions when players are in the "Organizer GUI" |
-| instant-item | The icon for providing details about how the "Instant Bar" functions when players are in the "Organizer GUI" |
+== 可以自定义什么内容? ==
+技能的物品徽标会被直接用在技能释放栏上, 这样就可以一目了然地区分不同的技能. 与此同时, 下文提到的技能详细信息都可以在 config.yml 中的 "Casting" 配置节下修改:
+|= 子配置项 |= 描述 |
+| 冷却时间(cooldown) | 防止频繁施法, 使用指定数值的游戏刻作为共享在施法栏中所有技能的施法冷却时间. 由释放技能导致的技能冷却时间依然会被计入该技能中. |
+| 施法指针(cast-indicator) | 控制 [[粒子特效辅助预览 | Particle Previews]] 的外形 |
+| 槽位(slot) | 技能树在快捷栏中的摆放位置 |
+| 物品徽标(item) | 当玩家没有可用技能可以释放时显示的物品徽标, 基本上充当占位符变量 |
+| 悬浮施法栏物品徽标(hover-item) | 在 "技能组织界面" 中提供有关于 "悬浮施法栏" 的详细信息的物品徽标 |
+| 即时施法栏物品徽标(instant-item) | 在 "技能组织界面" 中提供有关于 "即时施法栏" 的详细信息的物品徽标 |
 
-== How to Enable ==
-To use this casting method, open up config.yml, find the "Casting" section, set "enabled" and "bars" to true. If "bars" is set to false, [[Slot Casting | _Slot Casting]] will be used instead.
+== 如何启用 ==
+若要启用该施法方式, 打开 config.yml, 找到 "Casting" 配置节, 设置其下的 "enabled" 和 "bars" 子配置项为 true. 若 "bars" 子配置项被设置为 false, 将会使用 [[槽位施法 | _Slot Casting]] 方案.

@@ -10,5 +10,5 @@ SkillAPI Ìá¹©ÁËÒ»ÖÖ¼òÒ×µÄ·½·¨, Í¨¹ı´úÂë¼´¿É¿ªÊ¼´´ÔìÄú×Ô¼ºµÄ¼¼ÄÜ»òÖ°Òµ. Äú¿ÉÄÜĞèÒ
 * [[´úÂë¼¼ÄÜ|_Tutorial Coding Skills]]
 * [[Ö°Òµ|_Tutorial Coding Classes]]
 * [[×Ó²å¼ş|_Tutorial Coding Plugins]]
-* [[¶¯Ì¬´¥·¢Æ÷|_Tutorial Coding Triggers]]
-* [[¶¯Ì¬Ôª¼ş|_Tutorial Coding Components]]
+* [[´¥·¢Æ÷|_Tutorial Coding Triggers]]
+* [[Ôª¼ş|_Tutorial Coding Components]]

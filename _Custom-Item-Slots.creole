@@ -1,15 +1,15 @@
-== Description ==
-Items that can count towards attributes and can use requirement can be specified in the configuration by their slot number. This can allow you to have slots other than armor/held items to give bonuses. 
+== 简介 ==
+您可以于配置文件中指定计算位于哪些指定槽位中的物品装备为玩家带来的额外属性. 该功能允许您使得除了护甲/手持位物品的其他槽位中的物品也为玩家提供额外属性(例如饰品).
 
-== How to Customize ==
-Open up the config.yml, find the "Items" section, and then change the "slots" option to those you want to use. What various numbers correspond to are described in the config.yml and are:
-* 0-8 = hot bar (left is 0, right is 8)
-* 9-35 = main inventory (top left is 9, bottom right is 35)
-* 36 = boots
-* 37 = leggings
-* 38 = chestplate
-* 39 = helmet
-* 40 = off hand
+== 如何自定义 ==
+打开 config.yml, 找到 "Items" 配置节, 然后改动其下的 "slots" 子配置项为那些您想要使用的槽位. config.yml 中各种数字对应的含义如下:
+* 0-8 = 快捷栏 (左端为 0, 右端为 8)
+* 9-35 = 玩家背包 (左上角为 9, 右下角为 35)
+* 36 = 靴子
+* 37 = 护腿
+* 38 = 胸甲
+* 39 = 头盔
+* 40 = 副手
 
-== Related Features ==
-For a full list of what can affect the defined slots, see the [[Items page | Items]]
+== 相关功能 ==
+若需了解指定的槽位可以影响哪些属性的完整列表, 请查阅 [[Items 页面 | Items]]

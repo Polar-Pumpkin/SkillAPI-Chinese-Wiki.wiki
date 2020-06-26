@@ -1,16 +1,16 @@
-=== Activation ===
-Child effects are activated when a player launches a projectile
+=== 激活方式 ===
+当玩家发射投掷物时, 激活子组件.
 
-=== Options ===
-|= Name |= YAML Key |= Type |= Description |
-| Mana | mana | [[Boolean|_Option Boolean]] | Whether or not to use the mana cost before triggering |
-| Cooldown | cooldown | [[Boolean|_Option Boolean]] | Whether or not to check cooldowns before triggering |
-| Type | type | [[Dropdown|_Option Dropdown]] | Type of projectile to look for |
+=== 选项 ===
+|= 选项名 |= YAML 键 |= 类型 |= 描述 |
+| 法力检查(Mana) | mana | [[布尔值|_Option Boolean]] | 触发前是否扣除法力 |
+| 冷却检查(Cooldown) | cooldown | [[布尔值|_Option Boolean]] | 触发前是否检查冷却时间 |
+| 类型(Type) | type | [[下拉列表|_Option Dropdown]] | 需要监测的投掷物类型 |
 
-=== Details ===
-* Projectiles launched by skills will also trigger this unless launched within the same trigger
-* The "Cancel" mechanic will stop the original projectile from being launched
-* The [[value key|_Values]] "api-velocity" is provided and set to the launch speed of the projectile
+=== 详细信息 ===
+* 由技能发射的投掷物也可以触发此触发器, 除非是在同一触发器下发射的投掷物
+* "取消(Cancel)" 机制将会阻止原生 MC 投掷物的发射
+* 可用 [[值的唯一 ID|_Values]] "api-velocity" 来获取发射投掷物的速度
 
-=== Usage Examples ===
--- To be added --
+=== 使用示例 ===
+-- 即将到来(原文如此) --

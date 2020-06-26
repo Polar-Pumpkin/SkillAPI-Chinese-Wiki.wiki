@@ -1,20 +1,20 @@
-=== Activation ===
-Child effects are activated when a player attacks something
+=== 激活方式 ===
+当玩家对某物造成伤害时, 激活子组件.
 
-=== Options ===
-|= Name |= YAML Key |= Type |= Description |
-| Mana | mana | [[Boolean|_Option Boolean]] | Whether or not to use the mana cost before triggering |
-| Cooldown | cooldown | [[Boolean|_Option Boolean]] | Whether or not to check cooldowns before triggering |
-| Target Caster | caster | [[Boolean|_Option Boolean]] | Whether or not to target the caster |
-| Type | type | [[Dropdown|_Option Dropdown]] | The type of attack to look for (melee or projectile) |
-| Min Damage | dmg-min | [[Integer|_Option Integer]] | The minimum dealt damage required to trigger |
-| Max Damage | dmg-max | [[Integer|_Option Integer]] | The maximum dealt damage required to trigger |
+=== 选项 ===
+|= 选项名 |= YAML 键 |= 类型 |= 描述 |
+| 法力检查(Mana) | mana | [[布尔值|_Option Boolean]] | 触发前是否扣除法力 |
+| 冷却检查(Cooldown) | cooldown | [[布尔值|_Option Boolean]] | 触发前是否检查冷却时间 |
+| 施法者目标(Target Caster) | caster | [[布尔值|_Option Boolean]] | 下传目标是否为施法者 |
+| 类型(Type) | type | [[下拉列表|_Option Dropdown]] | 需要监测的攻击类型 (近战或投掷物) |
+| 最小伤害(Min Damage) | dmg-min | [[整数|_Option Integer]] | 触发该触发器所需的最小伤害值 |
+| 最大伤害(Max Damage) | dmg-max | [[整数|_Option Integer]] | 能触发该触发器的最大伤害值 |
 
-=== Details ===
-* The "Cancel" mechanic will stop the original attack from happening
-* The [[value key|_Values]] "api-dealt" is provided and set to the amount of damage dealt by the player
-* Using [[Damage Buff|_Mechanic Damage Buff]] on the caster without a delay will affect the current attack
-* Using [[Defense Buff|_Mechanic Defense Buff]] on the hit entity without a delay will affect the current attack
+=== 详细信息 ===
+* "取消(Cancel)" 机制将会阻止原生 MC 攻击伤害的产生
+* 可用 [[值的唯一 ID|_Values]] "api-dealt" 来获取玩家造成的伤害
+* 在没有延迟执行的情况下对施法者使用 [[伤害增益(Damage Buff) 机制|_Mechanic Damage Buff]] 可以影响到此次攻击
+* 在没有延迟执行的情况下对受击实体使用 [[防御增益(Defense Buff) 机制|_Mechanic Defense Buff]] 也可以影响到此次攻击
 
-=== Usage Examples ===
--- To be added --
+=== 使用示例 ===
+-- 即将到来(原文如此) --

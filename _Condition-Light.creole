@@ -1,14 +1,14 @@
-=== Condition ===
-Child components are applied to each target with health matching the specified settings.
+=== 触发条件(Condition) ===
+将其子组件的效果应用于每一个所处位置亮度满足要求的目标
 
-=== Options ===
-|= Name |= YAML Key |= Type |= Description |
-| Min Light | min-light | [[Scaling Number|_Option Scaling Number]] | The minimum light level needed |
-| Max Light | max-light | [[Scaling Number|_Option Scaling Number]] | The maximum light level needed |
+=== 选项 ===
+|= 选项名 |= YAML 键 |= 类型 |= 描述 |
+| 最小亮度(Min Light) | min-light | [[标度数字|_Option Scaling Number]] | 光照等级的最低要求 |
+| 最大亮度(Max Light) | max-light | [[标度数字|_Option Scaling Number]] | 光照等级的最高要求 |
 
-=== Description ===
-* The light level is based on the lighting strength at the current target's position
-* For details on what numbers are associated with various sources, see [[this wiki page|http://minecraft.gamepedia.com/Light]]
+=== 介绍 ===
+* 光照等级取决于目标所在位置的光照强度
+* 有关与光照强度与各种来源关联的数字的详细信息, 请查阅 [[维基百科页面|http://minecraft.gamepedia.com/Light]]
 
-=== Usage Examples ===
--- To be added --
+=== 使用示例 ===
+-- 即将到来(原文如此) --

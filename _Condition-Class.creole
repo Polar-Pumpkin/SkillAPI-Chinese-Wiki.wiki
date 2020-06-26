@@ -1,13 +1,13 @@
-=== Condition ===
-Child components are applied to each player target that is the designated class
+=== 触发条件(Condition) ===
+将其子组件的效果应用于每一个指定职业的玩家目标
 
-=== Options ===
-|= Name |= YAML Key |= Type |= Description |
-| Class | class | [[String|_Option String]] | The class to look for |
-| Exact | exact | [[Boolean|_Option Boolean]] | Whether or not to require the class specifically instead of it and it's subclasses |
+=== 选项 ===
+|= 选项名 |= YAML 键 |= 类型 |= 描述 |
+| 职业(Class) | class | [[字符串|_Option String]] | 目标职业 |
+| 精确判断(Exact) | exact | [[布尔值|_Option Boolean]] | 是否严格要求目标为该职业, 而不是该职业或该职业的子职业 |
 
-=== Description ===
-* If exact is false, any classes the specified one turns into will be included
+=== 介绍 ===
+* 若精确判断被设置为 false, 指定职业的任何转职职业(子职业)也会被算在内
 
-=== Usage Examples ===
--- To be added --
+=== 使用示例 ===
+-- 即将到来(原文如此) --

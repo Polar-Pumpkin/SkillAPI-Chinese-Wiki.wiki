@@ -1,14 +1,14 @@
-=== Condition ===
-Child components are applied to each target in a biome meeting the requirements
+=== 触发条件(Condition) ===
+将其子组件的效果应用于每一个所在的生物群系达到指定要求的目标
 
-=== Options ===
-|= Name |= YAML Key |= Type |= Description |
-| Type | type | [[Dropdown|_Option Dropdown]] | Whether to check for being in or out of the biome |
-| Biome | biome | [[Binary List|_Option Binary List]] | The biomes to look for |
+=== 选项 ===
+|= 选项名 |= YAML 键 |= 类型 |= 描述 |
+| 类型(Type) | type | [[下拉列表|_Option Dropdown]] | 在生物群系内或者外搜索目标 |
+| 生物群系(Biome) | biome | [[二元列表|_Option Binary List]] | 寻找的生物群系 |
 
-=== Description ===
-* When searching for in a biome, the target must be any of the selected biomes
-* When searching for out of a biome, the target must not be in any of the selected biomes
+=== 介绍 ===
+* 当于生物群系中搜索时, 目标必须位于所选定的生物群系中的任意一种中
+* 当于生物群系外搜索时, 目标不得位于所选定的生物群系中的任意一种中
 
-=== Usage Examples ===
--- To be added --
+=== 使用示例 ===
+-- 即将到来(原文如此) --

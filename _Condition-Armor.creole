@@ -1,22 +1,22 @@
-=== Condition ===
-Child components are applied to each target wearing a piece of armor matching the requirements
+=== 触发条件(Condition) ===
+将其子组件的效果应用于每一个穿着与要求相匹配的护甲的目标
 
-=== Options ===
-|= Name |= YAML Key |= Type |= Description |
-| Armor | armor | [[Dropdown|_Option Dropdown]] | The armor slot to check |
-| Check Material | check-mat | [[Boolean|_Option Boolean]] | Whether or not a specific material is needed |
-| Material | material | [[Dropdown|_Option Dropdown]] | The material to check for if the above option is set to true |
-| Check Data | check-data | [[Boolean|_Option Boolean]] | Whether or not a specific item data value is needed |
-| Data | data | [[Integer|_Option Integer]] | The data value that is required if the above option is set to true |
-| Check Lore | check-lore | [[Boolean|_Option Boolean]] | Whether or not to search for a specific line of lore |
-| Lore | lore | [[String|_Option String]] | The lore line that must be present if the above option is set to true |
-| Check Name | check-name | [[Boolean|_Option Boolean]] | Whether or not to look for a certain item name |
-| Name | name | [[String|_Option String]] | The name of the item needed if the above option is set to true |
-| Regex | regex | [[Boolean|_Option Boolean]] | Whether or not the name and lore options are used as [[regex strings | https://en.wikipedia.org/wiki/Regular_expression]]. |
+=== 选项 ===
+|= 选项名 |= YAML 键 |= 类型 |= 描述 |
+| 护甲(Armor) | armor | [[下拉列表|_Option Dropdown]] | 需要检查的护甲槽位 |
+| 类型检查(Check Material) | check-mat | [[布尔值|_Option Boolean]] | 是否需要检查指定物品类型 |
+| 物品类型(Material) | material | [[下拉列表|_Option Dropdown]] | 若上述选项被设置为 true, 要求检查的指定物品类型 |
+| 数据检查(Check Data) | check-data | [[布尔值|_Option Boolean]] | 是否需要检查指定的物品数据 |
+| 物品数据(Data) | data | [[整数|_Option Integer]] |若上述选项被设置为 ture, 要求检查的指定物品附加值数据 |
+| Lore 检查(Check Lore) | check-lore | [[布尔值|_Option Boolean]] | 是否需要检查包含指定的 Lore 内容 |
+| Lore | lore | [[字符串|_Option String]] | 若上述选项被设置为 true, 要求包含的指定 Lore 内容 |
+| 显示名检查(Check Name) | check-name | [[布尔值|_Option Boolean]] | 是否需要检查指定的物品名称 |
+| 物品名称(Name) | name | [[字符串|_Option String]] | 若上述选项被设置为 true, 要求的物品名称|
+| 正则表达式(Regex) | regex | [[布尔值|_Option Boolean]] | 物品名称/Lore 选项中的内容是否使用 [[正则表达式 | https://en.wikipedia.org/wiki/Regular_expression]]. |
 
-=== Description ===
-* All enabled checks must pass
-* Item materials are based off of the [[Bukkit Material List | https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html]]
+=== 介绍 ===
+* 所有启用的检查必须都通过
+* 物品类型基于 [[Bukkit 物品类型(Material) 列表 | https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html]]
 
-=== Usage Examples ===
--- To be added --
+=== 使用示例 ===
+-- 即将到来(原文如此) --

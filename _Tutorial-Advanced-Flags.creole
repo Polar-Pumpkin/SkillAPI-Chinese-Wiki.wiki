@@ -1,16 +1,16 @@
-== Toggle Passives ==
-| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/flagToggle.png}} | Flags can easily make toggle passives. The general setup is shown to the left. The Flag Toggle mechanic and Flag condition would use the same key for the flag. The "Heal" mechanic in this case would be where the passive effects would be. |
+== 切换被动 ==
+| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/flagToggle.png}} | 标识可以被轻松用于被动的切换功能. 大体上的配置已展示在左侧. 需要在标识切换(Flag Toggle)机制和标识(Flag)触发条件中使用相同的标识ID. 示例中的 "治疗(Heal)" 机制即为被动效果. |
 | _______________________________ 
 
-== Temporary Effects ==
-| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/flagTemp.png}} | Flags can also make temporary imbued effects. The example to the left causes projectiles fired by the player to explode on impact for a duration after casting the skill. You can use other triggers to do other interesting effects. The important part is the Flag condition. |
+== 临时效果 ==
+| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/flagTemp.png}} | 也可以用于创造临时效果. 在左侧的示例中施法者施法后所发射的投掷物将在撞击后持续爆炸一段时间. 您也可以用其他触发器做些其他有趣的效果. 最重要的一部分是标识(Flag)触发条件. |
 | _______________________________ 
 
-== Channeling ==
-| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/flagChannel.png}} | When you want to do an effect while channeling, flags can be used! While channeling, the "channel" flag is active. Check for that in a repeat mechanic, and you can apply effects while channeling. |
+== 吟唱 ==
+| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/flagChannel.png}} | 若您想要在吟唱中执行一些效果, 可以使用标识! 当吟唱时, "channel" 标识会被激活. 在一个重复(Repeat)机制中持续监测该标识, 您就可以在吟唱中应用任意技能效果了. |
 | _______________________________ 
 
-== No Targets Available ==
-| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/flagTargets.png}} | Flags are also useful for checking if there are targets available. The example shows trying to do an effect in an area, setting a flag if it affected anything. Checking for the flag after lets you know if there were any targets. |
+== 无有效目标 ==
+| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/flagTargets.png}} | 标识在检测是否存在有效目标时也非常好用. 该示例尝试在区域内执行技能效果, 当影响到任意目标时打上标识. 检查该标识即可获悉该范围内是否有有效目标. |
 | _______________________________ 
                 

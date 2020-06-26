@@ -1,12 +1,12 @@
-=== Condition ===
-Child components are applied to each target that is on fire
+=== 触发条件(Condition) ===
+将其子组件的效果应用于每一个着火了的目标
 
-=== Options ===
-|= Name |= YAML Key |= Type |= Description |
-| Type | type | [[Dropdown|_Option Dropdown]] | Whether or not the target should be on fire |
+=== 选项 ===
+|= 选项名 |= YAML 键 |= 类型 |= 描述 |
+| 类型(Type) | type | [[下拉列表|_Option Dropdown]] | 目标是否需要着火 |
 
-=== Description ===
-* This checks the target's "fire ticks" value, not if they're taking damage from fire
+=== 介绍 ===
+* 该触发条件的实现原理是检查目标实体的 "着火刻(fire ticks)" 值, 而不是它们当前是否正在受到火焰伤害
 
-=== Usage Examples ===
--- To be added --
+=== 使用示例 ===
+-- 即将到来(原文如此) --

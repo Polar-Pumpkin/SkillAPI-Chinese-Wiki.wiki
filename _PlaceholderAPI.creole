@@ -1,26 +1,26 @@
-== Available Placeholders ==
-| %sapi_attrib_points% | Number of attribute points available
-| %sapi_attrib_spent:<attribute>% | Number of attribute points invested into the given attribute
-| %sapi_attrib_total:<attribute>% | Total for the given attribute including equipment, invested points, base class attributes, and other bonuses 
-| %sapi_combo% | Current click combo text
-| %sapi_exp% | Current experience points for the default class group (0 if not professed)
-| %sapi_exp:<group>% | Current experience for a specific class group (0 if not professed)
-| %sapi_exp_total% | Total experience earned for the default class group (0 if not professed)
-| %sapi_exp_total:<group>% | Total experience earned for a specific class group (0 if not professed)
-| %sapi_exp_left% | Remaining experience required to the next level for the default class group
-| %sapi_exp_left:<group>% | Remaining experience required to the next level for a specific class group
-| %sapi_exp_req% | Total experience required to level up for the default class group
-| %sapi_exp_req:<group>% | Total experience required to level up for a specific class group
-| %sapi_level% | Current level for the default class group
-| %sapi_level:<group>% | Current level for a specific class group
-| %sapi_mana% | Current amount of mana
-| %sapi_mana_max% | Max amount of mana available
-| %sapi_mana_name% | Name of the mana for the player's default class
-| %sapi_mana_name:<group>% | Name of the mana for a specific class group
-| %sapi_prefix% | Player's class prefix for the default class group
-| %sapi_prefix:<group>% | Player's class prefix for a specific class group
-| %sapi_skill_level:<skill>% | Level of a specified skill
-| %sapi_skill_points% | Number of skill points available across all class groups
-| %sapi_skill_points:<group>% | Number of skill points available for a specific class group
-| %sapi_value:<key>% | A dynamic skill value using the given key. Will print names of targets saved via Remember mechanics
+== 可用变量 ==
+| %sapi_attrib_points% | 当前可用的属性点
+| %sapi_attrib_spent:<属性>% | 花费到指定属性中的属性点
+| %sapi_attrib_total:<属性>% | 指定属性当前拥有的全部点数, 包括装备提供的额外属性点, 手动投入的属性点, 职业基础属性值, 以及其他增益
+| %sapi_combo% | 当前的连击文本
+| %sapi_exp% | 默认职业组下的当前经验值 (若未加入该职业组中的任意职业则为 0)
+| %sapi_exp:<职业组>% | 指定职业组下的当前经验值 (若未加入该职业组中的任意职业则为 0)
+| %sapi_exp_total% | 默认职业组下获得的经验值总量 (若未加入该职业组中的任意职业则为 0)
+| %sapi_exp_total:<职业组>% | 指定职业组下获得的经验值总量 (若未加入该职业组中的任意职业则为 0)
+| %sapi_exp_left% | 默认职业组下距离下一级所需的经验值
+| %sapi_exp_left:<职业组>% | 指定职业组下距离下一级所需的经验值
+| %sapi_exp_req% | 默认职业组下升至下一级所需的经验值总量
+| %sapi_exp_req:<职业组>% | 指定职业组下升至下一级所需的经验值总量
+| %sapi_level% | 默认职业组下当前等级
+| %sapi_level:<职业组>% | 指定职业组下当前等级
+| %sapi_mana% | 当前法力值
+| %sapi_mana_max% | 法力值上限
+| %sapi_mana_name% | 默认职业组中法力的名称
+| %sapi_mana_name:<职业组>% | 指定职业组中法力的名称
+| %sapi_prefix% | 默认职业组中玩家的聊天前缀
+| %sapi_prefix:<职业组>% | 指定职业组中玩家的聊天前缀
+| %sapi_skill_level:<技能>% | 指定技能的等级
+| %sapi_skill_points% | 所有职业组中可用的技能点总量
+| %sapi_skill_points:<职业组>% | 指定职业组中课用的技能点
+| %sapi_value:<唯一 ID>% | 使用唯一 ID 获取的一个动态之. 将会显示通过记忆(Remember)机制保存的目标名
 | ___________________________________|

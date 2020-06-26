@@ -1,14 +1,14 @@
-=== Condition ===
-Child components are applied to each player target that has the required attribute amount
+=== 触发条件(Condition) ===
+将其子组件的效果应用于每一个达到指定的属性值的玩家目标
 
-=== Options ===
-|= Name |= YAML Key |= Type |= Description |
-| Attribute | attribute | [[String|_Option String]] | The attribute to require, matching the root key rather than the display |
-| Min | min | [[Scaling Number|_Option Scaling Number]] | The minimum amount of the attribute the player needs |
-| Max | max | [[Scaling Number|_Option Scaling Number]] | The maximum amount of the attribute the player needs |
+=== 选项 ===
+|= 选项名 |= YAML 键 |= 类型 |= 描述 |
+| 属性(Attribute) | attribute | [[字符串|_Option String]] | 所要求的目标属性, 匹配的是唯一 ID 而不是显示名 |
+| 最小值(Min) | min | [[标度数字|_Option Scaling Number]] | 指定属性玩家所需要达到的最低要求 |
+| 最大值(Max) | max | [[标度数字|_Option Scaling Number]] | 指定属性玩家可以达到的最高要求 |
 
-=== Description ===
-* This checks for total attribute points, including equipment bonuses, class attributes, and attribute buffs
+=== 介绍 ===
+* 该条件会检查所有的属性点, 包括所穿戴装备的属性提升, 职业的属性, 还有属性增益
 
-=== Usage Examples ===
--- To be added --
+=== 使用示例 ===
+-- 即将到来(原文如此) --

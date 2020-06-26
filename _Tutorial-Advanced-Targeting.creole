@@ -1,11 +1,11 @@
-== Default Target ==
-With most triggers, the player casting the skill is targeted by default. Due to this, you do not need to use the "Self" target. Exceptions are when the Trigger has an option to make it not target the caster.
+== 默认目标 ==
+对于大多数触发器, 施法的玩家默认是法术的目标. 对于此设定, 您就无需再使用 "自我选择(Self)" 目标选择器. 除非触发器拥有一个使其不再指向施法者的配置项.
 
-== Projectiles ==
-Projectiles fire out from the current target. You should not use things like "Linear" targeting to try to work with projectiles. A simple "Cast > Projectile" will work. One exception is when you use the "Rain" option, which you may want to fire from above the target.
+== 投掷物 ==
+投掷物会从当前目标中射出. 您应该避免将 "线性选择(Linear)" 目标选择器与投掷物搭配使用. 一个简单的 "施法(Cast) > 投掷物(Projectile)" 就可以很好的满足需求. 唯一的例外是您想使用 "落雨(Rain)" 配置项, 这将会使投掷物从目标的上方射出.
 
-== Direction ==
-All directional effects (ones that use "forward" or other target types like "Single", "Linear", and "Cone") use the direction faced by the current target, caster or not.
+== 方向 ==
+所有包含方向的技能效果 (比如使用了 "forward" 或其他目标类型例如 "单一选择(Single)", "线性选择(Linear)", 和 "锥形选择(Cone)") 一般使用目标面朝着的方向, 施法者或者其他目标.
             
-== Offset and Location ==
-Offset and Location targets create a fake entity at the appropriate location. Using effects directly on it will not do anything, but it can be useful to persist locations for further offsets or lingering AOE effects. For example, using an Offset target with a Repeat > Area inside of it will create a zoned AOE effect.
+== 偏移和坐标 ==
+偏移和位置选择这种目标选择器会在目标位置创建一个虚假的实体以可视化. 使用直接对目标造成影响的技能效果没有任何作用, 但是对于保留位置信息以供进一步偏移或使用雷击 AOE 效果来说非常有用. 举个例子, 使用 偏移(Offset) 目标选择器并搭配 重复(Repeat) > 区域选择(Area) 即可创建一个大型的区域 AOE 效果.

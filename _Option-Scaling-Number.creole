@@ -1,12 +1,12 @@
-=== Accepted Values ===
-Real numbers (not expressions) or [[value keys|_Values]]
+=== 接受的值 ===
+真实数字 (而不是表达式) 或 [[值(Value) 的唯一 ID|_Values]]
 
-=== Appearance ===
-A text box followed by a shorter text box
+=== 表现形式 ===
+一个文本框, 后接一个较短的文本框
 
 {{https://people.rit.edu/sms6462/mc/img/scalingNumberOption.png}}
 
-=== Details ===
-* The first box is the base amount (used at skill/class level 1)
-* The second box is the additional amount per skill/class level
-* These options can also be affected by [[attributes|Attributes]]
+=== 详细信息 ===
+* 第一个文本框为基础数字 (于 技能/职业 等级为 1 时使用)
+* 第二个文本框为每提升一 技能/职业 等级时增加的数字
+* 这些配置项也可以被 [[属性|Attributes]] 所影响

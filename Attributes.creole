@@ -1,51 +1,51 @@
-== Overview ==
-Attributes provide a flexible way to control various stats which the player can invest points into. Each class can have base amounts, skills can modify them, and items can have lore which provides extra attributes.
+== 概览 ==
+属性(Attributes) 提供了一种控制玩家可以灵活将属性点投入其中以改变其各种基础属性的方式. 每一职业初始都可以拥有若干属性值, 技能也可以改动它, 并且拥有特定 Lore 的物品也可以提供指定的属性值.
 
-== Enabling Attributes ==
-Attributes are disabled by default. To enable them, edit the config.yml and change "attributes-enabled" under "Classes" to true.
+== 启用属性系统 ==
+属性默认情况下已被禁用. 若要启用它, 编辑 config.yml 将 "Classes" 配置项下的子配置条目 "attributes-enabled" 更改为 true.
 
 == Attributes.yml ==
-This is the main config file for attributes. You can completely customize them, changing which ones are available and what they do. The available options are:
-* The name of the attribute
-* The max amount of points a player can invest
-* The icon used to represent the attribute in the GUI
-* What dynamic skill settings they affect
-* The stats they effect
+这是为属性系统的主配置文件. 您可以彻底地自定义它, 更改哪项属性是可用的或者它的执行逻辑. 可用的配置项有:
+* 属性名
+* 玩家可以投入其中属性点的最高数量
+* 于 GUI 中用于表示该属性的物品徽标
+* 它会影响到的动态技能设置
+* 它会影响到的基础属性
 
-== Default Attributes ==
- | Vitality       | +1 HP                    |
- | Spirit         | +1 Mana and +2.5% Regen  |
- | Intelligence   | +2.5% Skill Damage       |
- | Strength       | +2.5% Physical Damage    |
- | Dexterity      | +2.5% Skill Range        |
+== 默认属性 ==
+ | 活力(Vitality)       | +1 生命值                    |
+ | 精神力(Spirit)         | +1 法力值上限(Mana) 和 +2.5% 回复速度  |
+ | 智慧(Intelligence)   | +2.5% 技能伤害       |
+ | 强度(Strength)       | +2.5% 物理伤害    |
+ | 敏捷(Dexterity)      | +2.5% 技能范围        |
 
-== Stat Modifiers ==
-Attributes can directly modify certain stats. The format for these is the following:
+== 属性修改器 ==
+属性可以直接修改指定的基础属性. 对应格式如下所示:
 
-{{{<stat>: '<formula>'}}}
+{{{<基础属性>: '<计算公式>'}}}
 
-The <stat> part is the stat to modify, which can be one of these stats:
+<基础属性> 部分为需要修改的基础属性, 可以为以下任意一种:
 
-| armor | [PREM, 1.9+] Vanilla damage mitigation |
-| armor-toughness | [PREM, 1.9+] Secondary vanilla damage mitigation |
-| attack-speed | [PREM, 1.9+] Weapon recharge time |
-| cooldown | [PREM] Modifies skill cooldowns |
-| defense-<type> | [PREM] Reduces damage taken from various damage sources. See the [[DamageCause docs|https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html]] to see supported types. Use lower-case versions of it, such as \\ "defense-block_explosion".
-| exp | [PREM] increases all class experience gained |
-| health | The max health of the player |
-| hunger | [PREM] Increases how long hunger lasts. This attribute is always based off of a base value of 1. A resulting value of 2 would double how long the hunger bar lasts, for example.
-| hunger-heal | [PREM] Increases how much you heal while satiated
-| knockback-resist | [PREM, 1.9+] Probability of resisting knockback as a decimal (1.0 is 100% change to resist)
-| luck | [PREM, 1.9+] loot table chances |
-| mana | The max mana of the player |
-| mana-regen | The amount of mana regeneration the player has |
-| move-speed | The movement speed of the player |
-| physical-damage | The amount of damage done by physical (basic or projectile) attacks |
-| physical-defense | The amount of damage taken by physical (basic or projectile) attacks |
-| skill-damage | The amount of damage done by skills |
-| skill-damage-<classification> | [PREM] The amount of damage done by skills with the specified classification |
-| skill-defense | The amount of damage taken by skills |
-| skill-defense-<classification> | [PREM] The amount of damage taken by skills with the specified classification |
+| 护甲(armor) | [PREM, 1.9+] MC原生伤害减免 |
+| 护甲韧性(armor-toughness) | [PREM, 1.9+] MC原生次级伤害减免 |
+| 攻击速度(attack-speed) | [PREM, 1.9+] 物品攻击后读条至可再次攻击的时间 |
+| 冷却时间(cooldown) | [PREM] 修改技能的冷却时间 |
+| 防御(defense-<种类>) | [PREM] 减免来自特定伤害来源的伤害值. 详情请查阅 [[伤害来源 文档|https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html]] 来了解可用的伤害来源类型. 请输入全小写名称, 例如 \\ "defense-block_explosion".
+| 经验值(exp) | [PREM] 提升全职业获取到的经验值 |
+| 生命上限(health) | 玩家的生命值上限 |
+| 饱食度(hunger) | [PREM] 增加每格饱食度可以支持的时间. 此属性始终基于 1 的基本值. 例如, 值为 2 的该属性可以使饱食条的持续时间增加一倍.
+| 饱食度生命回复(hunger-heal) | [PREM] 增加饱食后的生命恢复
+| 击退抗性(knockback-resist) | [PREM, 1.9+] 抗击退的几率, 值为小数 (1.0 为 100% 抗击退)
+| 幸运(luck) | [PREM, 1.9+] 掉落表中获得高级材料的几率提升 |
+| 法力上限(mana) | 玩家的法力值上限 |
+| 法力回复(mana-regen) | 玩家的法力值回复速度 |
+| 移动速度(move-speed) | 玩家的移动速度 |
+| 物理伤害(physical-damage) | 物理攻击造成的伤害值 (例如普攻或投掷物) |
+| 物理防御(physical-defense) | 物理攻击的伤害减免 (普攻或投掷物) |
+| 技能伤害(skill-damage) | 由技能造成的伤害值 |
+| 特定技能伤害(skill-damage-<类别>) | [PREM] 指定类别的技能造成的伤害值 |
+| 技能防御(skill-defense) | 技能攻击的伤害减免 |
+| 特定技能防御(skill-defense-<类别>) | [PREM] 指定类别的技能攻击伤害减免 |
 |____________________________________|
 
 == 动态设置 ==

@@ -1,14 +1,14 @@
-=== Targets ===
-Applies child elements at the location the caster is looking at
+=== 目标选择 ===
+将施法者看向的位置传递至子组件.
 
-=== Options ===
-|= Name |= YAML Key |= Type |= Description |
-| Range | range | [[Scaling Number|_Option Scaling Number]] | How far away to be able to target |
+=== 选项 ===
+|= 选项名 |= YAML 键 |= 类型 |= 描述 |
+| 范围(Range) | range | [[标度数字|_Option Scaling Number]] | 可寻找目标的最远距离 |
 
-=== Details ===
-* Most mechanics will not do anything to the location, as it isn't an actual target
-* Should be combined with other targets such as [[Area|_Target Area]]
-* Can be used to make traps when used with [[Repeat|_Mechanic Repeat]]
+=== 详细信息 ===
+* 大多数机制(Mechanics)对传入的坐标类型的 "目标" 啥都不会做, 因为它并不是一个真正的实体目标
+* 应当与其他目标选择器联用, 例如 [[区域选择|_Target Area]]
+* 当于 [[重复(Repeat) 机制|_Mechanic Repeat]] 联用时可以用来制作陷阱
 
-=== Usage Examples ===
--- To be added --
+=== 使用示例 ===
+-- 即将到来(原文如此) --

@@ -1,13 +1,13 @@
-=== Activation ===
-Child effects are activated when a player kills something
+=== 激活方式 ===
+当玩家杀死了某东西时, 激活子组件.
 
-=== Options ===
-|= Name |= YAML Key |= Type |= Description |
-| Mana | mana | [[Boolean|_Option Boolean]] | Whether or not to use the mana cost before triggering |
-| Cooldown | cooldown | [[Boolean|_Option Boolean]] | Whether or not to check cooldowns before triggering |
+=== 选项 ===
+|= 选项名 |= YAML 键 |= 类型 |= 描述 |
+| 法力检查(Mana) | mana | [[布尔值|_Option Boolean]] | 触发前是否扣除法力 |
+| 冷却检查(Cooldown) | cooldown | [[布尔值|_Option Boolean]] | 触发前是否检查冷却时间 |
 
-=== Details ===
-* The [[Cancel|_Mechanic Cancel]] mechanic will not do anything to this trigger
+=== 详细信息 ===
+* [[取消(Cancel) 机制|_Mechanic Cancel]] 对此触发器无效
 
-=== Usage Examples ===
--- To be added --
+=== 使用示例 ===
+-- 即将到来(原文如此) --

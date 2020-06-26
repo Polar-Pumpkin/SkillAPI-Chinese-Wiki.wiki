@@ -1,13 +1,13 @@
-=== Condition ===
-Child components are applied to each player target who's combat status matches the conditions
+=== 触发条件(Condition) ===
+将其子组件的效果应用于每一个战斗状态满足要求的玩家目标
 
-=== Options ===
-|= Name |= YAML Key |= Type |= Description |
-| In Combat | combat | [[Boolean|_Option Boolean]] | Whether or not the target should be in target |
-| Seconds | seconds | [[Integer|_Option Integer]] | The amount of time since the last attack before being out of combat |
+=== 选项 ===
+|= 选项名 |= YAML 键 |= 类型 |= 描述 |
+| 是否在战斗(In Combat) | combat | [[布尔值|_Option Boolean]] | 目标是否应该 be in target (???没懂) |
+| 距上次工具时长/秒(Seconds) | seconds | [[整数|_Option Integer]] | 在脱离战斗状态之前自上次攻击后过去的时间 |
 
-=== Description ===
-* The seconds option is multiplied by 20 to convert it into ticks before flooring it
+=== 介绍 ===
+* 秒的选项值会在向下取整前被放大 20 倍以转换为游戏刻(ticks)
 
-=== Usage Examples ===
--- To be added --
+=== 使用示例 ===
+-- 即将到来(原文如此) --

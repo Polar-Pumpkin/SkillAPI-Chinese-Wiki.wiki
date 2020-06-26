@@ -21,7 +21,7 @@
 == 完整参考文档列表 ==
 
 === 触发器 ===
-| [[方块破坏|_Trigger Block Break]] | [[方块放置|_Trigger Block Place]] | [[技能释放|_Trigger Cast]] | [[效果清除|_Trigger Cleanup]] |
+| [[方块破坏|_Trigger Block Break]] | [[方块放置|_Trigger Block Place]] | [[施法|_Trigger Cast]] | [[效果清除|_Trigger Cleanup]] |
 | [[潜行|_Trigger Crouch]] | [[死亡|_Trigger Death]] | [[初始化|_Trigger Initialize]] | [[环境伤害|_Trigger Environment Damage]] | 
 | [[击杀|_Trigger Kill]] | [[着陆|_Trigger Land]] | [[射击|_Trigger Launch]] | [[移动|_Trigger Move]] |
 | [[物理伤害|_Trigger Physical Damage]] | [[技能伤害|_Trigger Skill Damage]] | [[受到物理伤害|_Trigger Took Physical Damage]] | [[受到技能伤害|_Trigger Took Skill Damage]] |
@@ -44,7 +44,7 @@
 
 === 机制 ===
 | [[属性|_Mechanic Attribute]] | [[方块|_Mechanic Block]] | [[增益|_Mechanic Buff]] | [[取消|_Mechanic Cancel]] | 
-| [[取消效果|_Mechanic Cancel Effect]] | [[频道|_Mechanic Channel]] | [[清除效果|_Mechanic Cleanse]] | [[指令|_Mechanic Command]] | 
+| [[取消特效|_Mechanic Cancel Effect]] | [[频道|_Mechanic Channel]] | [[清除效果|_Mechanic Cleanse]] | [[指令|_Mechanic Command]] | 
 | [[冷却|_Mechanic Cooldown]] | [[伤害|_Mechanic Damage]] | [[伤害增益|_Mechanic Damage Buff]] | [[Lore 伤害|_Mechanic Damage Lore]] | 
 | [[防御增益|_Mechanic Defense Buff]] | [[延迟|_Mechanic Delay]] | [[伪装|_Mechanic Disguise]] | [[耐久值|_Mechanic Durability]] | 
 | [[爆炸|_Mechanic Explosion]] | [[火焰|_Mechanic Fire]] | [[标识|_Mechanic Flag]] | [[清除标识|_Mechanic Flag Clear]] | 
@@ -52,13 +52,13 @@
 | [[设置生命值|_Mechanic Health Set]] | [[手持物品|_Mechanic Held Item]] | [[免疫|_Mechanic Immunity]] | [[中断|_Mechanic Interrupt]] | 
 | [[物品|_Mechanic Item]] | [[投掷物物品|_Mechanic Item Projectile]] | [[移除物品|_Mechanic Item Remove]] | [[射击|_Mechanic Launch]] | 
 | [[雷击|_Mechanic Lightning]] | [[法力|_Mechanic Mana]] | [[提示信息|_Mechanic Message]] | [[粒子|_Mechanic Particle]] | 
-| [[粒子动画|_Mechanic Particle Animation]] | [[粒子效果|_Mechanic Particle Effect]] | [[粒子投掷物|_Mechanic Particle Projectile]] | [[被动效果|_Mechanic Passive]] | 
+| [[粒子动画|_Mechanic Particle Animation]] | [[粒子特效|_Mechanic Particle Effect]] | [[粒子投掷物|_Mechanic Particle Projectile]] | [[被动效果|_Mechanic Passive]] | 
 | [[权限|_Mechanic Permission]] | [[药水效果|_Mechanic Potion]] | [[药水投掷物|_Mechanic Potion Projectile]] | [[投掷物实体|_Mechanic Projectile]] | 
 | [[合并|_Mechanic Purge]] | [[推力|_Mechanic Push]] | [[记忆目标|_Mechanic Remember Targets]] | [[重复|_Mechanic Repeat]] | 
 | [[音效|_Mechanic Sound]] | [[速度|_Mechanic Speed]] | [[状态|_Mechanic Status]] | [[嘲讽|_Mechanic Taunt]] | 
-| [[触发器|_Mechanic Trigger]] | [[添加值|_Mechanic Value Add]] | [[属性值|_Mechanic Value Attribute]] | [[复制值|_Mechanic Value Copy]] | 
+| [[触发器|_Mechanic Trigger]] | [[值增|_Mechanic Value Add]] | [[属性值|_Mechanic Value Attribute]] | [[复制值|_Mechanic Value Copy]] | 
 | [[距离值|_Mechanic Value Distance]] | [[生命值|_Mechanic Value Health]] | [[坐标值|_Mechanic Value Location]] | [[Lore 值|_Mechanic Value Lore]] | 
-| [[Lore 格位值|_Mechanic Value Lore Slot]] | [[法力值|_Mechanic Value Mana]] | [[倍数值|_Mechanic Value Multiply]] | [[变量值|_Mechanic Value Placeholder]] | 
-| [[随机值|_Mechanic Value Random]] | [[Value Set|_Mechanic Value Set]] | [[路径点|_Mechanic Warp]] | [[路径点坐标|_Mechanic Warp Location]] | 
+| [[Lore 格位值|_Mechanic Value Lore Slot]] | [[法力值|_Mechanic Value Mana]] | [[值倍增|_Mechanic Value Multiply]] | [[变量值|_Mechanic Value Placeholder]] | 
+| [[随机值|_Mechanic Value Random]] | [[设置值|_Mechanic Value Set]] | [[路径点|_Mechanic Warp]] | [[路径点坐标|_Mechanic Warp Location]] | 
 | [[随机路径点|_Mechanic Warp Random]] | [[路径点切换|_Mechanic Warp Swap]] | [[目标路径点|_Mechanic Warp Target]] | [[路径点值|_Mechanic Warp Value]] | 
 | [[狼群|_Mechanic Wolf]] | 

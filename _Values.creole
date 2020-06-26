@@ -1,32 +1,32 @@
-=== Overview ===
-Values are numbers set via skills that can be used in a variety of ways within dynamic skills. They are set using related mechanics.
+=== 概览 ===
+值(Value)是可以在动态技能中以多种方式使用的通过技能决定的数值. 它们通过相关的机制(Mechanic)来指定.
 
-=== Related Mechanics ===
-* [[Value Add|_Mechanic Value Add]]
-* [[Value Attribute|_Mechanic Value Attribute]]
-* [[Value Copy|_Mechanic Value Copy]]
-* [[Value Distance|_Mechanic Value Distance]]
-* [[Value Health|_Mechanic Value Health]]
-* [[Value Location|_Mechanic Value Location]]
-* [[Value Lore|_Mechanic Value Lore]]
-* [[Value Lore Slot|_Mechanic Value Lore Slot]]
-* [[Value Mana|_Mechanic Value Mana]]
-* [[Value Multiply|_Mechanic Value Multiply]]
-* [[Value Placeholder|_Mechanic Value Placeholder]]
-* [[Value Random|_Mechanic Value Random]]
-* [[Value Set|_Mechanic Value Set]]
+=== 相关机制 ===
+* [[值增(Value Add)|_Mechanic Value Add]]
+* [[属性值(Value Attribute)|_Mechanic Value Attribute]]
+* [[复制值(Value Copy)|_Mechanic Value Copy]]
+* [[距离值(Value Distance)|_Mechanic Value Distance]]
+* [[生命值(Value Health)|_Mechanic Value Health]]
+* [[坐标值(Value Location)|_Mechanic Value Location]]
+* [[Lore 值(Value Lore)|_Mechanic Value Lore]]
+* [[Lore 格位值(Value Lore Slot)|_Mechanic Value Lore Slot]]
+* [[法力值(Value Mana)|_Mechanic Value Mana]]
+* [[倍增值(Value Multiply)|_Mechanic Value Multiply]]
+* [[变量值(Value Placeholder)|_Mechanic Value Placeholder]]
+* [[随机值(Value Random)|_Mechanic Value Random]]
+* [[设置值(Value Set)|_Mechanic Value Set]]
 
-=== Special Values ===
-| api-taken | The amount of damage a player received when using the [[Took Physical Damage|_Trigger Took Physical Damage]], [[Took Skill Damage|_Trigger Took Skill Damage]], or [[Environment Damage|_Trigger Environment Damage]] triggers |
-| api-dealt | The amount of damage a player dealt when using the [[Physical Damage|_Trigger Physical Damage]] or [[Skill Damage|_Trigger Skill Damage]] triggers |
-| api-velocity | The speed of a launched projectile when using the [[Launch|_Trigger Launch]] trigger |
-| api-distance | The fallen distance when using the [[Land|_Trigger Land]] trigger |
+=== 特殊值 ===
+| api-taken | 当使用 [[受到物理伤害|_Trigger Took Physical Damage]], [[受到技能伤害|_Trigger Took Skill Damage]], 或 [[环境伤害|_Trigger Environment Damage]] 触发器时, 玩家受到的伤害 |
+| api-dealt | 当使用 [[物理伤害|_Trigger Physical Damage]] 或 [[技能伤害|_Trigger Skill Damage]] 触发器时, 玩家造成的伤害 |
+| api-velocity | 当使用 [[发射|_Trigger Launch]] 触发器时, 射出的投掷物的速度 |
+| api-distance | 当使用 [[着陆|_Trigger Land]] 触发器时, 下落的高度 |
 | __________
 
-=== Using Values ===
-[[Scaling Number|_Option Scaling Number]] or [[Scaling Time|_Option Scaling Time]] options can use the keys associated with a value instead of a regular number, allowing for more flexible effects
+=== 使用值 ===
+[[标度数字(Scaling Number)|_Option Scaling Number]] 或 [[标度时间(Scaling Time)|_Option Scaling Time]] 选项可以使用一个与值相关的唯一 ID 来替代一个常数值, 这样就可以达到更加灵活的效果
 
-=== Further Reading ===
+=== 进一步了解 ===
 For visuals and examples of what you can do with values, read the tutorial page here:
 
 [[Advanced Values Tutorial|_Tutorial Advanced Values]]

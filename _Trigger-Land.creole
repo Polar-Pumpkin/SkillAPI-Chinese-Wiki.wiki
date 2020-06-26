@@ -1,16 +1,16 @@
-=== Activation ===
-Child effects are activated when a player casts the skill using any of the casting methods.
+=== 激活方式 ===
+当玩家通过任意方式释放一个技能后, 激活子组件. (后面应该还有条件限制, 但是原文就写了这么点)
 
-=== Options ===
-|= Name |= YAML Key |= Type |= Description |
-| Mana | mana | [[Boolean|_Option Boolean]] | Whether or not to use the mana cost before triggering |
-| Cooldown | cooldown | [[Boolean|_Option Boolean]] | Whether or not to check cooldowns before triggering |
-| Min Distance | min-distance | [[Integer|_Option Integer]] | Minimum distance needed to fall |
+=== 选项 ===
+|= 选项名 |= YAML 键 |= 类型 |= 描述 |
+| 法力检查(Mana) | mana | [[布尔值|_Option Boolean]] | 触发前是否扣除法力 |
+| 冷却检查(Cooldown) | cooldown | [[布尔值|_Option Boolean]] | 触发前是否检查冷却时间 |
+| 最小距离(Min Distance) | min-distance | [[整数|_Option Integer]] | 需要掉落的最小距离 |
 
-=== Details ===
-* Can be used in conjunction with "Launch" or another mobility skill to create effects on impact
-* The [[Cancel|_Mechanic Cancel]] mechanic will not do anything to this trigger
-* The [[value key|_Values]] "api-distance" is provided and set to the distance the player fell
+=== 详细信息 ===
+* 可以与其他移动类技能例如 "发射(Launch)" 联用以在发生碰撞时产生效果
+* [[取消(Cancel) 机制|_Mechanic Cancel]] 对此触发器无效
+* 可用 [[值的唯一 ID|_Values]] "api-distance" 来获取玩家掉落的距离
 
-=== Usage Examples ===
--- To be added --
+=== 使用示例 ===
+-- 即将到来(原文如此) --

@@ -1,136 +1,126 @@
-## Step 1 - Extend Skill
-To begin, you need to make a java class that extends Skill. This is the base class provided by SkillAPI that acts as a template for a skill. Your class should look something like this:
+## 第 1 步 - 继承 Skill 类
+起步工作, 您需要创建一个继承了 Skill 类的 Java 类. 这是一个由 SkillAPI 提供的技能类的基础, 类似于一个技能的模板. 您的类应该看起来是这个样子的:
 ```java
 public class MySkill extends Skill
 ```
-## Step 2 - The Constructor
-Skill provides four different constructors for you to use. What one you use depends on what you want the skill to be. The four options are:
+## 第 2 步 - 类构造器
+技能类有四种不同的构造器供您使用. 取决于您希望您的技能是什么类型的. 四种选项分别为:
 ```java
-//This constructor is to make a basic skill with the default layout for the icon. 
+// 该构造器用于创建一个基础的技能带有默认的显示图标. 
 //
-// The "name" is what you want to call the skill. This is used to cast the skill via
-// command, bind the skill, and it is what shows up in messages and the icon.
+// 参数 "name" 是您的技能名字. 将被用于通过命令施法, 绑定技能, 抑或是在提示信息或图标中展示出来.
 //
-// The "type" is just flavor text you want to use to classify the skill. Common examples
-// would be something like "AOE Utility" or "Single Target"
+// 参数 "type" 只是您要用来对技能进行分类的标签文本. 简单的示例: "AOE 范围法术(AOE Utility)" 或 "单体法术(Single Target)"
 //
-// The "indicator" is the type of item you want to use to represent your skill. This is
-// displayed in the skill tree GUI
+// 参数 "indicator" 是您想要用来代表您技能的图标的物品类型. 将在技能树 GUI 中展示.
 //
-// The "maxLevel" is what level your skill can be upgraded to. 
+// 参数 "maxLevel" 是您技能的最大等级. 
 Skill(String name, String type, Material indicator, int maxLevel);
 
-// This constructor is the same as the previous one except it also lets you have the skill require
-// another skill to  be leveled up before it can be upgraded itself.
+// 该构造器与上一个基本一致, 除了在升级该技能需要解锁另外一个技能及达到指定等级作为前置条件.
 //
-// The "skillReq" is the name of the skill you want to require.
+// 参数 "skillReq" 是前置技能的技能名.
 //
-// The "skillReqLevel" is the level which the skill must reach before you can upgrade this one
+// 参数 "skillReqLevel" 是前置技能所需达到的等级
 Skill(String name, String type, Material indicator, int maxLevel, String skillReq, int skillReqLevel);
 
-// This is the same as the first option, except the indicator can have extra data put onto it
-// such as MaterialData or durability to get the exact item you want. It can also have lore or
-// a custom name put on it to override the default layout for the skill icon
+// 该构造器与第一个构造器一致, 除了参数 indicator 可以携带额外的数据
+// 例如 MaterialData 或耐久值, 以自定义化您的技能图标.
+// 也可以带有自定义 Lore 或者物品显示名以覆盖默认的技能图标物品的内容.
 Skill(String name, String type, ItemStack indicator, int maxLevel);
 
-// This is like the previous one, but has the same requirement options as the second constructor.
+// 该构造器与上一个类似, 但是与第二个一样, 有一个前置需求.
 Skill(String name, String type, ItemStack indicator, int maxLevel, String skillReq, int skillReqLevel);
 ```
-## Step 3 - Description
-You can give a description for the skill which will show up in the icon text. To add to the description, use this method:
+## 第 3 步 - 简介
+您可以为技能设置一个将会在技能图标中显示的简介. 若要添加简介内容, 调用以下代码:
 ```java
-// You can add as many lines as you want.
-// It is suggested to keep lines between 20-30 characters on average
+// 您想添加多少行简介, 就可以添加多少行.
+// 建议平均每行简介保持在 20-30 字符之间.
 getDescription().add("line of text");
 ```
-## Step 4 - Attributes
-You can set attributes for the skill to either control built-in settings like cooldown, skill point cost, mana cost, or level requirement. These can also be used to set your own values to use in your mechanics. All the attributes you set will be automatically configurable. Here\'s how to set them:
+## 第 4 步 - 属性
+您可以设置技能的属性, 以控制内置的技能设置例如冷却时间, 技能点花费, 法力值消耗, 或等级需求. 也可以设置值以用于机制中. 您设置的所有属性都可以自动配置. 以下是设置方法:
 ```java
-// The general method structure:
+// 基础方法结构:
 // settings.set(String key, double base, double scale);
 // settings.set(String key, Object value);
 //
-// The "base" is how much the attribute starts with at level 1
-// The "scale" is how much it increases each time the skill is leveled up
+// 参数 "base" 是技能等级为 1 时的初始值
+// 参数 "scale" 是技能每次升级时, 值所增长的大小.
 //
-// Just providing one argument lets you store non-scaling things like strings, ints, etc.
+// 仅填入一个参数即可存储不会变动的数据值, 例如字符串, 数值等.
 
-// The level requirement for the skill. The player must reach the given level before being
-// able to unlock/upgrade the skill.
+// 技能的等级需求. 玩家必须达到指定等级才能解锁/升级该技能.
 settings.set(SkillAttribute.LEVEL, 1, 1);
 
-// This is how many skill points it costs to unlock/upgrade the skill
+// 决定了需要多少技能点才能解锁/升级该技能
 settings.set(SkillAttribute.COST, 1, 0);
 
-// The cooldown of the skill or how much time a player must wait before casting it again
+// 玩家在施法一次后需要等待多久才能再次施法
 settings.set(SkillAttribute.COOLDOWN, 10, -1);
 
-// The mana cost of the skill. The mana will be consumed when the skill is successfully cast.
-// If a player doesn\'t have enough mana, the skill will not be castable. If mana is disabled,
-// this will not do anything.
+// 技能的法力值消耗. 将会在施法成功后扣除指定的法力值.
+// 若玩家没有足够的法力值, 将无法施法该技能.
+// 若法力值系统被禁用, 该配置项没有任何意义.
 settings.set(SkillAttribute.MANA, 10, 2);
 
-// You can define as many custom attributes as you want using strings as keys
+// 您可以使用字符串作为ID, 来存储任何您想要存储的属性值.
 settings.set("Damage", 5, 2);
 settings.set("Duration", 3, 1);
 ```
-## Step 5 - Implementing a Skill Type
-Your skill should implement one of the three available interfaces to line it up with the API. You can implement more than one if you want to, although generally this is not necessary. The available interfaces are:
+## 第 5 步 - 实现一个技能类型接口
+您的技能类应当实现三个可用接口中的一个以将其与 API 中的其他技能类保持一致. 只要您想, 您可以实现多个接口, 尽管大体来讲这是没有必要的. 三个可用的接口分别为:
 ### SkillShot
 ```java
-// Interface for skills that can be cast without a direct target.
-// Common applications would include firing projectiles, self-targeting
-// skills, and AOE abilities around yourself or where you are looking.
+// 代表无需直接目标即可施法的技能类型接口.
+// 常见的应用包含发射投掷物, 自我施法类技能, 以及围绕施法者周围或施法者所看向的地区的 AOE 技能.
 public interface SkillShot {
  
-    // Handles casting the skill without a specific target. This is to be used for non-target
-    // skills such as skills that apply to your reticle, AOE skills around yourself, or
-    // other skills that do not need a direct target.
-    // This provides who is casting the skill and the level they have reached for the skill
+    // 执行不带有明确目标的施法动作的代码. 该方法适用于不带有目标的技能, 
+    // 例如应用于您自身的技能, 围绕您自身的 AOE 范围技能, 或者其他不需要直接目标的技能.
+    // 该方法提供了一个施法者及其施法时的技能等级作为可用参数.
     public boolean cast(LivingEntity user, int level);
 }
 ```
 ### TargetSkill
 ```java
-// Interface for skills that can only be cast on a direct target.
-// Common applications would include striking a single enemy, 
-// charging to the target, swapping places, or effects like that.
+// 代表需要一个明确目标的技能类型接口.
+// 常见应用包括召唤落雷攻击一个敌人,
+// 对目标使用电击, 交换位置, 或其他效果.
 public interface TargetSkill {
 
-    // Handles casting the skill when a direct target is present.
-    // This provides who is casting the skill, the level of the skill they have reached,
-    // who they are targeting, and whether or not the target is an ally of the caster.
+    // 执行当目标被指定时的施法动作的代码.
+    // 该方法提供了一个施法者, 技能等级, 施法目标, 以及施法目标是否为施法者的盟友作为可用参数.
     public boolean cast(LivingEntity user, LivingEntity target, int level, boolean ally);
 }
 ```
 ### PassiveSkill
 ```java
-// This interface doesn\'t give a skill the ability to be cast, but provides
-// ways to set up and clean up skills that act the moment the player gets
-// the skill and stop when they lose the skill, die, or log off.
+// 该接口所代表的技能没有施法的能力,
+// 但是给予了方法来(在玩家获得技能时)启动, (在玩家失去技能, 死亡, 或下线时)结束技能效果.
 public interface PassiveSkill {
 
-    // Requests the skill to be updated for the user when they upgrade the skill.
-    // Generally you will remove old effects and apply the new effect if it is
-    // something like a lasting buff. If you are getting the data each application,
-    // you may not need to do anything to update the skill.
+    // 在玩家升级技能时发起更新技能效果内容的请求.
+    // 大体上来讲您应该在这里清除旧的技能效果并应用一个新的(如果是一个持续的增益). 
+    // 若您只是在获取每个程序的数据值,
+    // 您可能不需要在更新技能效果时做任何事情.
     public void update(LivingEntity user, int prevLevel, int newLevel);
 
-    // This tells you when to set up the skill for a user. This will be called
-    // when the user logs in, spawns, or unlocks the skill. You may add the
-    // user to a list or a map to mark them as having the skill active or
-    // you could just apply a permanent buff until told to remove it.
+    // 该方法将在玩家激活该技能时执行. 例如玩家上线, 重生, 或刚解锁该技能.
+    // 您可能需要将该玩家添加到一个数组或表中以标记其该技能处于激活状态,
+    // 或给予其一个永久的增益, 直到被通知需要移除它.
     public void initialize(LivingEntity user, int level);
 
-    // This is where you would clean up the effects for the user, removing
-    // them from lists or removing buffs from them. This is called when the
-    // user dies, logs out, or downgrades the skill back to level 0.
+    // 该方法将在需要清除该玩家的被动效果时执行, 将其从列表中移除, 或是移除其身上的增益.
+    // 将在玩家死亡, 下线, 或降级该技能至等级 0 时执行.
     public void stopEffects(LivingEntity user, int level);
 }
 ```
-## Step 6 - Events
-If you need to use events in your skill, you just need to implement Bukkit\'s Listener class and SkillAPI will automatically handle registering your EventHandler methods.
-### Example Skill
+## Step 6 - 事件监听
+若您需要在您的技能中监听事件, 只需要实现 Bukkit 的监听器(Listener)类接口, 然后 SkillAPI 将会自动处理并注册您的监听器(EventHandler).
+
+### 示例技能
 ```java
 import com.rit.sucy.player.Protection;
 import com.sucy.skill.api.skills.Skill;

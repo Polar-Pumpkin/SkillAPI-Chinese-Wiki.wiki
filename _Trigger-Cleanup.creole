@@ -1,13 +1,13 @@
-=== Activation ===
-Child effects are activated when the skill is being deactivated due to the player dying, quitting, changing class, or refunding the skill
+=== 激活方式 ===
+当玩家死亡, 退出游戏, 改变职业或降级技能时, 激活子组件.
 
-=== Options ===
-This trigger doesn't have any options.
+=== 选项 ===
+这个目标选择器没有配置项
 
-=== Details ===
-* Used to clean up passive effects such as permanent flags
-* Will only trigger on death, quitting, and changing class if the skill was already unlocked
-* The [[Cancel|_Mechanic Cancel]] mechanic will not do anything to this trigger
+=== 详细信息 ===
+* 用于清除被动效果, 例如永久性标识(Flags)
+* 技能已经解锁后仅死亡, 退出游戏和改变职业时激活
+* [[取消(Cancel) 机制|_Mechanic Cancel]] 对此触发器无效
 
-=== Usage Examples ===
--- To be Added --
+=== 使用示例 ===
+-- 即将到来(原文如此) --

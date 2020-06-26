@@ -1,14 +1,14 @@
-=== Condition ===
-Child components are applied to each target with mana matching the specified settings.
+=== 触发条件(Condition) ===
+将其子组件的效果应用于每一个法力值满足选项设置条件的目标
 
-=== Options ===
-|= Name |= YAML Key |= Type |= Description |
-| Type | type | [[Dropdown|_Option Dropdown]] | What to look for with the target's mana. This can be flat mana, percentage remaining, difference compared to the caster, or difference in percentages compared to the caster |
-| Min Value | min-value | [[Scaling Number|_Option Scaling Number]] | The minimum mana (or percentage) needed |
-| Max Value | max-value | [[Scaling Number|_Option Scaling Number]] | The maximum mana (or percentage) needed |
+=== 选项 ===
+|= 选项名 |= YAML 键 |= 类型 |= 描述 |
+| 类型(Type) | type | [[下拉列表|_Option Dropdown]] | 如何比较目标的法力值. 可以为法力值, 剩余百分比, 与施法者差值, 或者与施法者的剩余百分比差值 |
+| 最小值(Min Value) | min-value | [[标度数字|_Option Scaling Number]] | 所要求的最低法力值(或剩余百分比) |
+| 最大值(Max Value) | max-value | [[标度数字|_Option Scaling Number]] | 所能接受的最高法力值(或剩余百分比) |
 
-=== Description ===
-* Using 0 as a minimum can be used for checking mana below a certain threshold
+=== 介绍 ===
+* 将 0 设置为最小值可以判断目标法力值是否低于某一个阈值(设置的最大值)
 
-=== Usage Examples ===
--- To be added --
+=== 使用示例 ===
+-- 即将到来(原文如此) --

@@ -1,12 +1,12 @@
-=== Targets ===
-Switches the current target(s) to those set using the [[Remember Targets|_Mechanic Remember Targets]] mechanic.
+=== 目标选择 ===
+从使用 [[记忆目标(Remember Targets) 机制|_Mechanic Remember Targets]] 记忆的目标中选择其一.
 
-=== Options ===
-|= Name |= YAML Key |= Type |= Description |
-| Key | key | [[String|_Option String]] | The key the target was remembered using |
+=== 选项 ===
+|= 选项名 |= YAML 键 |= 类型 |= 描述 |
+| 唯一 ID(Key) | key | [[String|_Option String]] | 使用机制保存时设置的唯一 ID |
 
-=== Details ===
-* Skills for the [[Wolf|_Mechanic Wolf]] mechanic can use "api-owner" to target the player who summoned the wolf
+=== 详细信息 ===
+* 对于使用 [[狼群(Wolf) 机制|_Mechanic Wolf]] 的技能可以使用 "api-owner" 来以召唤狼的玩家为目标
 
-=== Usage Examples ===
--- To be added --
+=== 使用示例 ===
+-- 即将到来(原文如此) --

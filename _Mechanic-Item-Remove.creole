@@ -1,24 +1,24 @@
-=== Condition ===
-Removes an item from each targeted player that meets the requirements.
+=== 效果 ===
+为每位目标玩家移除达到了条件的物品.
 
-=== Options ===
-|= Name |= YAML Key |= Type |= Description |
-| Amount | amount | [[Scaling Number|_Option Scaling Number]] | How many of the item to remove |
-| Check Material | check-mat | [[Boolean|_Option Boolean]] | Whether or not a specific material is needed |
-| Material | material | [[Dropdown|_Option Dropdown]] | The material to check for if the above option is set to true |
-| Check Data | check-data | [[Boolean|_Option Boolean]] | Whether or not a specific item data value is needed |
-| Data | data | [[Integer|_Option Integer]] | The data value that is required if the above option is set to true |
-| Check Lore | check-lore | [[Boolean|_Option Boolean]] | Whether or not to search for a specific line of lore |
-| Lore | lore | [[String|_Option String]] | The lore line that must be present if the above option is set to true |
-| Check Name | check-name | [[Boolean|_Option Boolean]] | Whether or not to look for a certain item name |
-| Name | name | [[String|_Option String]] | The name of the item needed if the above option is set to true |
-| Regex | regex | [[Boolean|_Option Boolean]] | Whether or not the name and lore options are used as [[regex strings | https://en.wikipedia.org/wiki/Regular_expression]]. |
+=== 选项 ===
+|= 选项名 |= YAML 键 |= 类型 |= 描述 |
+| 数量(Amount) | amount | [[标度数字|_Option Scaling Number]] | 需要移除多少个目标物品 |
+| 类型检查(Check Material) | check-mat | [[布尔值|_Option Boolean]] | 是否需要检查指定物品类型 |
+| 物品类型(Material) | material | [[下拉列表|_Option Dropdown]] | 若上述选项被设置为 true, 要求检查的指定物品类型 |
+| 数据检查(Check Data) | check-data | [[布尔值|_Option Boolean]] | 是否需要检查指定的物品数据 |
+| 物品数据(Data) | data | [[整数|_Option Integer]] |若上述选项被设置为 ture, 要求检查的指定物品附加值数据 |
+| Lore 检查(Check Lore) | check-lore | [[布尔值|_Option Boolean]] | 是否需要检查包含指定的 Lore 内容 |
+| Lore | lore | [[字符串|_Option String]] | 若上述选项被设置为 true, 要求包含的指定 Lore 内容 |
+| 显示名检查(Check Name) | check-name | [[布尔值|_Option Boolean]] | 是否需要检查指定的物品名称 |
+| 物品名称(Name) | name | [[字符串|_Option String]] | 若上述选项被设置为 true, 要求的物品名称|
+| 正则表达式(Regex) | regex | [[布尔值|_Option Boolean]] | 物品名称/Lore 选项中的内容是否使用 [[正则表达式 | https://en.wikipedia.org/wiki/Regular_expression]]. |
 
-=== Description ===
-* All enabled checks must pass
-* If the player doesn't have enough of the item, what's present will be removed
-* Often should use the Inventory or related condition beforehand to make sure the item is present
-* Item materials are based off of the [[Bukkit Material List | https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html]]
+=== 介绍 ===
+* 所有启用的检查必须都通过
+* 就算玩家没有足够数量的目标物哦, 当前拥有的部分也会被移除
+* 通常应事先使用背包(Inventory)条件或相关的其他条件来确保目标物品存在
+* 物品类型基于 [[Bukkit 物品类型(Material) 列表 | https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html]]
 
-=== Usage Examples ===
--- To be added --
+=== 使用示例 ===
+-- 即将到来(原文如此) --

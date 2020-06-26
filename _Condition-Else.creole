@@ -1,12 +1,12 @@
-=== Activation ===
-Child effects are activated when the previous effect failed (missing targets or conditions not passing).
+=== 激活方式 ===
+若上一个效果激活失败(目标丢失或不满足条件), 激活其子组件的效果.
 
-=== Options ===
-This trigger doesn't have any options.
+=== 选项 ===
+该触发器没有任何选项.
 
-=== Details ===
-* Shortcut instead of creating opposite scenarios
-* More efficient than alternatives such as flags
+=== 详细信息 ===
+* 这是一个快捷的流程控制, 而不需要创建一个与上一个触发器条件相反的元件
+* 比 标识(Flags) 等等效的替代方法更高效
 
-=== Usage Examples ===
--- To be added --
+=== 使用示例 ===
+-- 即将到来(原文如此) --

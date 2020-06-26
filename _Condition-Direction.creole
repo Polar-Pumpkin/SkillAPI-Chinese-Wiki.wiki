@@ -1,14 +1,14 @@
-=== Condition ===
-Child components are applied to each target depending on if the target or caster is facing towards or away from the other depending on settings.
+=== 触发条件(Condition) ===
+将其子组件的效果应用于每一个与施法者面对面或其他朝向(取决于选项设置)的目标
 
-=== Options ===
-|= Name |= YAML Key |= Type |= Description |
-| Type | type | [[Dropdown|_Option Dropdown]] | Whether or not the target needs to be looking in a direction or the caster |
-| Direction | direction| [[Dropdown|_Option Dropdown]] | Whether or not they have to be facing towards or away |
+=== 选项 ===
+|= 选项名 |= YAML 键 |= 类型 |= 描述 |
+| 类型(Type) | type | [[下拉列表|_Option Dropdown]] | 目标是否需要与施法者达到下文中的方向设置 |
+| 方向(Direction) | direction| [[下拉列表|_Option Dropdown]] | 施法者与目标是否需要面对面或其他情况 |
 
-=== Description ===
-* Direction is determined using a 180 degree assumption. The line would essentially be perpendicular to their line of sight
-* Can handle backstabs by having the type as "Target" and the direction as "Away"
+=== 介绍 ===
+* 使用 180 角度相对定位方向. 基线基本垂直于它们的视线
+* 将类型设置为 "Target" , 方向设置为 "Away", 可以达到处理背刺的效果
 
-=== Usage Examples ===
--- To be added --
+=== 使用示例 ===
+-- 即将到来(原文如此) --
